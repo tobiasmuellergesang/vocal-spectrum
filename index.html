@@ -3,7 +3,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Vocal Spectrum · V1.10</title>
+<title>Vocal Spectrum · V1.12 Beta</title>
 <style>
 :root{color-scheme:dark;--bg:#0b1017;--panel:#131c28;--line:#293645;--text:#e7edf5;--muted:#9aaabe;--mint:#61f0c7;--amber:#ffc26b}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1510px;margin:auto;padding:22px}header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}h1{font-size:clamp(23px,3vw,34px);line-height:1.15;margin:0;letter-spacing:-.04em}h2{font-size:15px;margin:0;font-weight:650}p{margin:4px 0}.eyebrow{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--mint);font-weight:750}.muted,small{color:var(--muted)}small{font-size:12px}button,input,select{font:inherit}button,.filebtn{cursor:pointer;background:#202e40;color:var(--text);border:1px solid #35465b;border-radius:8px;padding:8px 13px;font-weight:600;white-space:nowrap}button:hover:not(:disabled),.filebtn:hover{border-color:var(--mint)}button:disabled{opacity:.42;cursor:not-allowed}button.primary{background:var(--mint);color:#08251d;border-color:var(--mint)}button.recording{color:#ff9797;border-color:#ef7777}button:focus-visible,input:focus-visible,select:focus-visible,.filebtn:focus-within{outline:2px solid var(--mint);outline-offset:3px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:15px;min-width:0}.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}.status{display:flex;align-items:center;gap:8px;min-height:25px;color:var(--muted);font-size:12px;margin-bottom:13px;overflow-wrap:anywhere}.dot{width:8px;height:8px;border-radius:50%;background:#687b90;flex-shrink:0}.dot.live{background:var(--mint);box-shadow:0 0 12px #61f0c770}.dot.error{background:#ff8585}.layout{display:grid;grid-template-columns:minmax(0,1fr) 294px;gap:14px;align-items:start}.left{display:grid;gap:14px;min-width:0}.meters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:12px}.meter{background:#0e1722;border-radius:9px;padding:10px 12px;min-width:0}.meter span{display:block;color:var(--muted);font-size:11px}.meter strong{font-size:clamp(16px,2.4vw,27px);font-variant-numeric:tabular-nums;letter-spacing:-.035em;white-space:nowrap}.meter:first-child strong{color:var(--mint)}.head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 9px}.legend{display:flex;align-items:center;gap:7px;flex-wrap:wrap;color:var(--muted);font-size:11px}.key{width:17px;height:3px;background:var(--mint);border-radius:2px}.gradient{height:8px;width:75px;border-radius:3px;background:linear-gradient(90deg,#080d19,#343a83,#a63b91,#ef7440,#ffda75,#fffbe9)}canvas{display:block;width:100%;border-radius:7px;background:#0a1019}#spec{height:clamp(315px,49vh,540px)}#spectrum{height:190px;touch-action:pan-y}.side{display:grid;gap:13px}.side section+section{border-top:1px solid var(--line);padding-top:13px}.side h2{margin-bottom:9px}.field{display:grid;gap:5px;margin:9px 0}.field label,.label{color:#c8d3e2;font-size:12px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pair>*{min-width:0}input[type=number],select{width:100%;min-width:0;background:#0d1520;color:var(--text);border:1px solid #35465b;border-radius:7px;padding:7px 8px}input[type=range]{width:100%;accent-color:var(--mint);margin:2px 0}input[type=checkbox]{accent-color:var(--mint);width:16px;height:16px;margin:0;flex-shrink:0}.check{display:flex;align-items:center;gap:8px;margin:10px 0;font-size:13px}.rangehead{display:flex;justify-content:space-between;align-items:center;gap:8px}.rangehead output{color:var(--mint);font-size:12px;font-variant-numeric:tabular-nums}.warning{color:#edc88c;background:#292217;border:1px solid #514029;border-radius:8px;padding:9px;font-size:12px}.media{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.media audio{width:min(100%,360px);height:34px}.media a{color:var(--mint);font-size:12px}.hidden,[hidden]{display:none!important}.filebtn input{position:absolute;width:1px;height:1px;opacity:0}.footer{margin-top:13px;font-size:12px;color:var(--muted)}.mini{font-size:12px;color:var(--muted);margin:7px 0 0}.presets{display:flex;gap:5px;flex-wrap:wrap}.presets button{padding:5px 8px;font-size:11px}.version{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:5px 10px}.topright{display:flex;gap:10px;align-items:center}.levelbar{height:4px;background:#233143;border-radius:4px;margin-top:3px;overflow:hidden}.levelbar i{display:block;width:0;height:100%;background:var(--mint)}@media(max-width:850px){.layout{grid-template-columns:1fr}.side{grid-template-columns:repeat(2,minmax(0,1fr))}.side section+section{border:0;padding:0}}@media(max-width:520px){main{padding:10px}.panel{padding:10px}.meters{grid-template-columns:1fr 1fr;gap:6px}.side{grid-template-columns:1fr}.side section+section{border-top:1px solid var(--line);padding-top:12px}button,.filebtn{padding:8px 10px;font-size:12px}#spec{height:340px}}
 .practice{margin:0 0 14px;padding-bottom:12px;border-bottom:1px solid var(--line)}.practice-buttons,.vibtools{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.practice-buttons button{font-size:12px;padding:8px 10px}.practice-buttons button[aria-pressed=true]{color:var(--mint);border-color:var(--mint);background:#19362f}.vibtools{margin:0 0 8px}.vibtools button{font-size:12px}.vibtools small{flex:1;min-width:120px}#vibResults{margin-top:8px;font-size:12px;color:var(--muted);display:grid;gap:4px}#vibResults strong{color:var(--mint)}
@@ -47,51 +47,101 @@ header{margin-bottom:10px}.eyebrow{text-transform:none;letter-spacing:.045em;fon
 /* 1.10: quieter controls, refined typography, and history navigation */
 :root{--bg:#141518;--text:#eeedf0;--muted:#a9a9b0;--line:#303137;--panel:#1b1c20;--mint:#d0d5da;--amber:#e3ba86}body{font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;letter-spacing:-.012em}main{max-width:1180px;padding-top:24px}header{margin-bottom:16px}.eyebrow{font-size:11px;letter-spacing:.085em;font-weight:500;color:#aaa9b0}.version{font-size:10px;font-variant-numeric:tabular-nums;letter-spacing:.03em}h1{font-weight:620;letter-spacing:-.045em}.toolbar{gap:7px}.toolbar button,.toolbar .filebtn,button,.filebtn{background:#202125;border-color:#34353b;border-radius:8px;font-weight:500}.toolbar #start[aria-pressed=true],.practice-buttons button[aria-pressed=true],.switch button[aria-pressed=true]{background:#3b3d42;border-color:#73757c}.toolbar .toolcaption{white-space:nowrap;word-break:normal;overflow-wrap:normal}.switch{background:#1e1f23;border:1px solid #2e3035;border-radius:8px}.switch button{border-radius:5px}.view-switch{margin:8px 0;gap:12px}.main-chart #spec,#spectrum{border-radius:8px}#spec{touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}#spec:active{cursor:grabbing}.chart-wrap,.chart-stack{position:relative}.history-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:23px;margin:3px 1px 0;color:var(--muted);font-size:10px;font-variant-numeric:tabular-nums}.history-bar button{display:inline-flex;align-items:center;gap:5px;font-size:10px;padding:3px 7px;background:#27292e}.history-bar svg{width:13px;height:13px}.calibration-pop{position:absolute;z-index:5;left:8px;right:8px;bottom:49px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:12px;background:#202126f5;border:1px solid #52545b;border-radius:10px;box-shadow:0 6px 25px #0006}.calibration-pop strong{display:block;font-size:13px;font-weight:600}.calibration-pop small{display:block;font-size:11px}.calibration-choices{display:flex;gap:6px;margin-left:auto}.calibration-choices button{padding:7px 10px;font-size:12px}.calibration-choices #autoCalYes{background:#e2e2e5;color:#17181b;border-color:#e2e2e5}.quick-controls{margin-top:13px;gap:8px}.quick-handle,.db-handle{border-radius:6px;background:#383a40;border-color:#777980}.main-chart .practice-buttons button{padding-left:8px;border-color:#34363c}.actions{gap:6px}.actions button{background:#202125;border-color:#34353b}.advanced{border-color:#303137}.messages{gap:2px}.session-status{color:var(--muted)}@media(max-width:520px){main{padding:14px 10px 18px}.quick-controls{gap:5px}.main-chart .practice-buttons button{padding-left:5px}.calibration-pop{padding:9px;gap:7px}.toolbar button,.toolbar .filebtn{height:57px}}
 </style>
+
+<style id="v111">
+.toolbar{display:flex;max-width:380px;gap:6px;flex-wrap:nowrap}.toolbar button,.toolbar .filebtn{flex:0 1 62px;min-width:0;height:52px;padding:4px 2px}.toolbar .toolcaption{font-size:10px;white-space:nowrap;line-height:1.2}.toolbar button#record{color:#f18a86}.toolbar #record.recording{color:#ff9090;border-color:#bf6562;background:#41282b}.toolbar #record.recording .when-not-recording{display:none}.toolbar #record.recording .when-recording{display:block}.toolbar #record.recording .when-recording rect{rx:1.5}.toolbar #start[aria-pressed=true]{color:#eee}.pitch-mini{margin-left:auto;display:flex;align-items:baseline;gap:7px;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:12px;color:#c1c5cb}.pitch-mini strong{font-size:17px;color:#f0f3f5}.pitch-mini small{font-size:10px}.view-switch{flex-wrap:wrap;gap:6px 9px}.history-bar button{display:none!important}.reference-key{display:inline-block;width:15px;height:2px;background:#a6e5f7;vertical-align:middle}.chart-wrap{position:relative}#exportOverlay{position:absolute;inset:0;pointer-events:none;z-index:3;overflow:hidden}.export-shade{position:absolute;background:rgba(0,0,0,.53);pointer-events:none}.selection-handle{position:absolute;pointer-events:auto;touch-action:none;width:38px;transform:translateX(-50%);background:transparent!important;border:0!important;padding:0!important;border-radius:0!important;cursor:ew-resize;box-shadow:none}.selection-handle:before{content:'';position:absolute;top:0;bottom:0;left:50%;width:2px;background:white;transform:translateX(-50%)}.selection-handle:after{content:'';position:absolute;top:70%;left:50%;width:10px;height:31px;background:white;border-radius:4px;transform:translate(-50%,-50%);box-shadow:0 0 5px #000b}.export-controls{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:6px 0}.export-controls span{font-variant-numeric:tabular-nums;font-size:11px;flex:1;min-width:102px}.export-controls button{font-size:12px;min-height:42px;padding:6px 10px}#exportSave{background:#e8e8ec;color:#161719}.karaoke-panel{border:1px solid #34363c;border-radius:8px;margin:9px 0 12px;background:#1a1b1f}.karaoke-panel summary{cursor:pointer;min-height:40px;padding:9px 10px;color:#d4d7dc;font-size:13px;font-weight:550}.karaoke-panel summary span:last-child{float:right;color:#9da1ab;font-size:11px;font-weight:400}.karaoke-body{padding:0 10px 10px}.karaoke-imports{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:8px}.karaoke-imports label{display:flex;align-items:center;justify-content:center;min-height:42px;flex:1;font-size:12px;padding:6px}.track-meta{display:flex;align-items:center;gap:8px;min-height:33px;color:#c9cbd1;font-size:11px}.track-meta>span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0}.track-meta button{padding:1px 9px;height:34px;font-size:18px}.track-check{display:flex;align-items:center;gap:5px;white-space:nowrap}.track-check input{width:15px;height:15px}.track-offset{display:flex;align-items:center;gap:8px;font-size:12px;margin:6px 0}.track-offset input{width:90px;min-width:0}.track-labels{display:flex;justify-content:space-between;font-size:11px;color:#9fa3aa;font-variant-numeric:tabular-nums}#tracks{height:86px;background:#101217;touch-action:none;cursor:ew-resize;border-radius:4px}#trackSeek{width:100%;margin:1px 0;height:20px;accent-color:#cdd4d9}.filter-module{margin-top:8px;border-top:1px solid #303137;padding-top:5px}.filter-module .check{margin:6px 0;min-height:34px}.filter-module #filterFields{padding-bottom:8px}.filter-module .field{margin:3px 0}.advanced .meters{grid-template-columns:1fr;max-width:240px}.advanced .meter strong{font-size:19px}.mini[hidden]{display:none!important}@media(max-width:520px){.toolbar{gap:5px}.toolbar button,.toolbar .filebtn{flex:1 1 0;max-width:70px;height:52px}.toolbar .toolcaption{font-size:9.5px}.pitch-mini{gap:5px;font-size:11px}.pitch-mini strong{font-size:15px}.view-switch #viewLabel{font-size:10px;max-width:109px;line-height:1.12}.view-switch{gap:5px}.karaoke-imports label{font-size:11px}.track-meta{gap:5px}.track-meta button{flex:none}.track-check{font-size:10px}}
+</style>
+<script type="importmap">
+{"imports":{"onnxruntime-web":"https://unpkg.com/onnxruntime-web@1.29.0/dist/ort.all.min.mjs"}}
+</script>
+<style>
+.song-separation{display:grid;gap:8px;margin:0 0 12px;padding:0 0 12px;border-bottom:1px solid var(--line)}
+.song-separation label.filebtn{display:flex;align-items:center;justify-content:center;min-height:43px;background:#30343a;border-color:#4b5057;width:100%;font-size:13px;font-weight:600;white-space:normal;line-height:1.35;text-align:center;position:relative}
+.song-separation label.filebtn:focus-within{outline:2px solid #a5e8ff;outline-offset:2px}
+.song-separation .filebtn:has(input:disabled){opacity:.5;pointer-events:none}
+.song-separation small,.song-separation .mini,.legal-song{color:var(--muted);font-size:11px;line-height:1.45}
+.song-separation progress{display:block;width:100%;height:6px;accent-color:#a5e8ff}
+.song-separation [hidden],#songExport[hidden]{display:none!important}
+#songProgressLabel{font-variant-numeric:tabular-nums;margin:0 0 6px}
+.legal-song summary{cursor:pointer;padding:2px 0}
+.legal-song a{color:#b7d6e5;text-decoration:underline}
+.legal-song p{margin:5px 0}
+#songExport{font-size:11px;padding:6px 8px;align-self:start;white-space:normal}
+</style>
 </head>
 <body><main>
-<header><div><div class="eyebrow">Tobias Müller</div><h1>Vocal Spectrum</h1></div><div class="topright"><span class="version">Version 1.10</span></div></header>
-<div class="toolbar"><button aria-label="Mikrofon starten" aria-pressed="false" id="start" title="Mikrofon starten" type="button"><svg aria-hidden="true" class="when-idle" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="none"></path></svg><svg aria-hidden="true" class="when-live" fill="none" stroke="currentColor" stroke-linecap="round" viewbox="0 0 24 24"><path d="M9 5v14M15 5v14" stroke-width="3.5"></path></svg><span class="toolcaption" id="startCaption">Start</span></button><button aria-label="Aufnehmen" aria-pressed="false" id="record" title="Aufnehmen" type="button"><svg aria-hidden="true" class="when-not-recording" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><circle cx="12" cy="12" fill="currentColor" r="7" stroke="none"></circle></svg><svg aria-hidden="true" class="when-recording" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect fill="currentColor" height="12" rx="1" stroke="none" width="12" x="6" y="6"></rect></svg><span class="toolcaption" id="recordCaption">Aufnahme</span></button><button aria-label="Verlauf löschen" id="clear" title="Verlauf löschen" type="button"><svg aria-hidden="true" class="" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 10v7m4-7v7"></path></svg><span class="toolcaption" id="clearCaption">Löschen</span></button><label class="filebtn" title="Audiodatei öffnen"><svg aria-hidden="true" class="" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"></path></svg><input accept="audio/*,.webm,.ogg,.m4a,.mp3,.wav,.flac" aria-label="Audiodatei öffnen" id="file" type="file"/><span class="toolcaption">Datei</span></label></div><div aria-live="polite" class="session-status"><span class="status-part"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M9 5v14M15 5v14" id="viewIcon"></path></svg><span id="viewState">Bild angehalten,</span></span><span class="status-part"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M9 9v3a3 3 0 0 0 5 2M9 5a3 3 0 0 1 6 1v3M5 10v2a7 7 0 0 0 12 5M19 10v2M12 19v3M9 22h6M3 3l18 18" id="micIcon"></path></svg><span id="micState">Mikrofon ausgeschaltet</span></span><span class="rec-status" hidden="" id="recordState"></span></div>
-<div class="panel media" hidden="" id="mediaBox" style="margin-bottom:14px"><audio controls="" id="audio" preload="metadata"></audio><span class="muted" id="mediaName"></span><a download="" hidden="" id="download">Aufnahme speichern</a><button hidden="" id="toMic" type="button">Zum Mikrofon</button></div><section class="panel main-chart"><div class="view-switch"><div aria-label="Ansicht" class="switch" role="group"><button aria-label="Live-Spektrogramm" aria-pressed="true" id="viewSpec" title="Live-Spektrogramm" type="button"><svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><path d="M2 5q5-4 10 0t10 0M2 10q5-4 10 0t10 0M2 15q5-4 10 0t10 0M2 20q5-4 10 0t10 0"></path></svg></button><button aria-label="Momentanes Spektrum" aria-pressed="false" id="viewSpectrum" title="Momentanes Spektrum" type="button"><svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><path d="M2 21l3-1 2-17 3 17 3-10 3 10 3-6 3 7"></path></svg></button></div><span id="viewLabel">Live-Spektrogramm (Zeitverlauf)</span></div><div class="chart-stack"><div id="specView"><div class="chart-wrap"><canvas aria-label="Spektrogramm: Frequenz über Zeit" id="spec"></canvas></div><div class="history-bar"><span id="historyLabel">Verlauf · bis zu 60 s</span><button hidden id="backLive" type="button">Zur Gegenwart <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m5 3 5 5-5 5m6-10v10"/></svg></button></div><div class="legend chart-legend"><span hidden="" id="pitchLegend"><span class="key"></span> F₀</span> <span id="legendLow">−110</span><span class="gradient" id="gradient"></span><span id="legendHigh">−45 dBFS</span></div></div><div hidden="" id="spectrumView"><section class="spectrum-inner"><canvas aria-label="Aktuelles Frequenzspektrum mit optionalem Filterband" id="spectrum"></canvas><div class="spectrum-bounds"><span class="upper"><i></i>Obergrenze <b id="spectrumUpper">−45 dBFS</b></span><span class="lower"><i></i>Untergrenze <b id="spectrumLower">−110 dBFS</b></span></div><p class="mini" id="spectrumHint">Obertonmarkierungen erscheinen bei erkannter Grundfrequenz.</p></section></div><div class="calibration-pop" id="autoCal" hidden role="group" aria-label="Automatische Kalibrierung"><div><strong>Darstellung kalibrieren?</strong><small>Die ersten 3 s mit kräftigem Signal auswerten.</small></div><div class="calibration-choices"><button id="autoCalNo" type="button">Nein</button><button id="autoCalYes" type="button">Kalibrieren</button></div></div></div><div class="quick-controls"><div id="presetColumn"><div class="practice"><div class="head"><h2>Presets</h2><small hidden="" id="presetStatus">Darstellung frei einstellbar</small></div><div class="practice-buttons"><button aria-pressed="false" data-practice="overtone" type="button">Obertongesang</button><button aria-pressed="false" data-practice="distortion" type="button">Distortion</button><button aria-pressed="false" data-practice="twang" type="button">Twang</button><button aria-pressed="false" data-practice="vibrato" type="button">Vibrato</button><button aria-pressed="false" data-practice="melody" type="button">Melodieverlauf</button></div></div></div><div class="rail-column"><span class="rail-title">Frequenz</span><span class="rail-end">10 kHz</span><div class="quick-rail freq-rail" id="freqRail"><div class="quick-track"><div class="quick-band" id="freqBand"></div></div><button aria-label="Obere Frequenzgrenze" aria-orientation="vertical" class="quick-handle freq-upper" id="freqUpper" role="slider" type="button"></button><button aria-label="Untere Frequenzgrenze" aria-orientation="vertical" class="quick-handle freq-lower" id="freqLower" role="slider" type="button"></button></div><span class="rail-end">Hz</span><div class="freq-exact"><input aria-label="Untere Frequenz exakt in Hertz" id="freqLowExact" inputmode="numeric" step="1" type="number"/><input aria-label="Obere Frequenz exakt in Hertz" id="freqHighExact" inputmode="numeric" step="1" type="number"/></div></div><div class="rail-column time-column"><span class="rail-title">Zeit</span><span class="rail-end">15 s</span><div class="quick-rail" id="timeRail"><div class="quick-track"><div class="quick-band" id="timeBand"></div></div><button aria-label="Zeitspanne" aria-orientation="vertical" class="quick-handle" id="timeHandle" role="slider" type="button"></button></div><span class="rail-end">1 s</span></div><div class="rail-column" id="brightnessColumn"><span class="rail-title">Helligkeit</span><span class="rail-end">0 dB</span><div aria-label="Darstellungsgrenzen" class="db-control"><div class="db-rail" id="dbRail"><div class="db-track"><div class="db-band" id="dbBand"></div></div><button aria-label="Obergrenze" aria-orientation="vertical" aria-valuemax="0" aria-valuemin="-100" aria-valuenow="-45" class="db-handle high" id="dbUpper" role="slider" type="button"><svg aria-hidden="true" viewbox="0 0 20 20"><circle cx="10" cy="10" r="4"></circle><path d="M10 1v2m0 14v2M1 10h2m14 0h2M3.6 3.6 5 5m10 10 1.4 1.4m0-12.8L15 5M5 15l-1.4 1.4"></path></svg><span id="dbUpperVal">−45</span></button><button aria-label="Untergrenze" aria-orientation="vertical" aria-valuemax="-55" aria-valuemin="-145" aria-valuenow="-110" class="db-handle low" id="dbLower" role="slider" type="button"><svg aria-hidden="true" viewbox="0 0 20 20"><circle cx="10" cy="10" r="2.5"></circle><path d="M10 4v1m0 10v1M4 10h1m10 0h1M5.8 5.8l.8.8m6.8 6.8.8.8m0-8.4-.8.8m-6.8 6.8-.8.8"></path></svg><span id="dbLowerVal">−110</span></button></div><span class="db-range" id="dbSpan">65 dB</span></div></div></div><div class="view-switch axis-switch"><div aria-label="Frequenzachse" class="switch" role="group"><button aria-label="Lineare Frequenzachse" aria-pressed="false" id="axisLinear" type="button"><svg fill="none" stroke="currentColor" stroke-width="1.4" viewbox="0 0 28 28"><path d="M5 3V25M5 5H12M5 14H12M5 23H12"></path><g fill="currentColor" font-size="8" stroke="none"><text x="16" y="8">3</text><text x="16" y="17">2</text><text x="16" y="26">1</text></g></svg></button><button aria-label="Logarithmische Frequenzachse" aria-pressed="true" id="axisLog" type="button"><svg fill="none" stroke="currentColor" stroke-width="1.4" viewbox="0 0 28 28"><rect height="22" rx="1.5" width="22" x="3" y="3"></rect><path d="M10.3 16V25M17.7 16V25"></path><path d="M8 3h4.6v13H8zM15.4 3H20v13h-4.6z" fill="currentColor" stroke="none"></path></svg></button></div><span id="axisLabelText">Logarithmisch</span></div><div id="detailArea"><div class="field"><label for="detail">Farbauflösung nach Intensität</label><div aria-hidden="true" class="gradient" id="detailGradient" style="width:100%;height:24px"></div><div class="rangehead"><small>Leise</small><small>Laut</small></div><div class="rangehead" style="align-items:start;gap:12px"><small style="flex:1">Leise besser differenzieren</small><small style="flex:1;text-align:right">Laute besser differenzieren</small></div><input aria-describedby="detailVal" id="detail" max="100" min="-100" step="5" type="range" value="50"/><output aria-live="polite" for="detail" id="detailVal" style="text-align:center;color:var(--mint);font-size:12px">Lineare Farbzuordnung</output><button hidden="" id="detailReset" style="width:100%;white-space:normal" type="button">Auf linear zurücksetzen</button><small hidden="">Verteilt die Farbauflösung neu, ohne die dB-Grenzen oder das Audiosignal zu verändern.</small></div></div><div class="actions" id="actions"><button disabled="" id="analyseVibrato" type="button"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24"><path d="M2 12h3l3-7 4 14 4-14 3 7h3"></path></svg><span>Vibratoanalyse</span><small>Rate &amp; Amplitude</small></button><button id="calibrate" title="Intensitätsgrenzen einmalig anhand des sichtbaren Spektrums einstellen." type="button"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24"><path d="M5 3v18M12 3v18M19 3v18M2 8h6M9 15h6M16 10h6"></path></svg><span>Kalibrieren</span><small>Intensitätsgrenzen</small></button><button id="fitPitch" title="Frequenzachse einmalig an den sichtbaren Grundtonverlauf anpassen." type="button"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24"><path d="M15 15l6 6M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14M7 10h6M10 7v6"></path></svg><span>Grundton-Zoom</span><small>Tonhöhenverlauf</small></button></div><div class="messages" id="messages"><small aria-live="polite" id="vibStatus" role="status">Pause drücken, um Vibrato auszuwerten.</small><small aria-live="polite" id="calibrationStatus" role="status">Einmalig · Grenzen bleiben fest</small><div hidden="" id="vibResults"></div><div class="status" role="status"><span class="dot" id="dot"></span><span id="status">Bereit. Mikrofon starten oder eine lokale Audiodatei öffnen.</span></div></div><div hidden="" id="legacyControls"><input id="fmin" max="23990" min="0" step="10" type="number" value="20"/><input id="fmax" max="24000" min="50" step="50" type="number" value="5000"/><select id="scale"><option value="linear">Linear</option><option selected="" value="log">Logarithmisch</option></select><input id="seconds" max="15" min="1" step="1" type="range" value="8"/><input id="floor" max="-10" min="-145" step="1" type="range" value="-110"/><input id="ceiling" max="0" min="-135" step="1" type="range" value="-45"/><output id="secondsVal">8 s</output><output id="floorVal">−110 dBFS</output><output id="ceilingVal">−45 dBFS</output><small id="dynamicVal">Dynamikbereich: 65 dB</small></div></section><details class="advanced"><summary>Erweiterte Einstellungen</summary><section class="panel analysis-panel"><div class="meters"><div class="meter"><span>Grundfrequenz F₀</span><strong id="hz">–</strong></div><div class="meter"><span>Tonhöhe (A4 = 440 Hz)</span><strong id="note">–</strong></div><div class="meter"><span>Abweichung</span><strong id="cents">–</strong></div><div class="meter"><span>Signalpegel RMS</span><strong id="level">–</strong><div class="levelbar"><i id="levelbar"></i></div></div></div></section><aside class="panel side">
+<header><div><div class="eyebrow">Tobias Müller</div><h1>Vocal Spectrum</h1></div><div class="topright"><span class="version">Version 1.12 · Beta</span></div></header>
+<div class="toolbar"><button aria-label="Wiedergabe starten" aria-pressed="false" id="start" title="Wiedergabe starten" type="button"><svg aria-hidden="true" class="when-idle" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M8 5l12 7-12 7z" fill="currentColor" stroke="none"></path></svg><svg aria-hidden="true" class="when-live" fill="none" stroke="currentColor" stroke-linecap="round" viewbox="0 0 24 24"><path d="M9 5v14M15 5v14" stroke-width="3.5"></path></svg><span class="toolcaption" id="startCaption">Play</span></button><button aria-label="Aufnehmen" aria-pressed="false" id="record" title="Aufnehmen" type="button"><svg aria-hidden="true" class="when-not-recording" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><circle cx="12" cy="12" fill="currentColor" r="7" stroke="none"></circle></svg><svg aria-hidden="true" class="when-recording" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect fill="currentColor" height="12" rx="1" stroke="none" width="12" x="6" y="6"></rect></svg><span class="toolcaption" id="recordCaption">Aufnahme</span></button><button aria-label="Verlauf löschen" id="clear" title="Verlauf löschen" type="button"><svg aria-hidden="true" class="" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 10v7m4-7v7"></path></svg><span class="toolcaption" id="clearCaption">Löschen</span></button><label class="filebtn" title="Audiodatei öffnen"><svg aria-hidden="true" class="" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5M4 16v5h16v-5"></path></svg><input accept="audio/*,.webm,.ogg,.m4a,.mp3,.wav,.flac" aria-label="Audiodatei öffnen" id="file" type="file"/><span class="toolcaption">Öffnen</span></label><button id="export" type="button" aria-label="Audioausschnitt exportieren" title="Audioausschnitt exportieren"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg><span class="toolcaption">Export</span></button></div><div aria-live="polite" class="session-status"><span class="status-part"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M9 5v14M15 5v14" id="viewIcon"></path></svg><span id="viewState">Bild angehalten,</span></span><span class="status-part"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M9 9v3a3 3 0 0 0 5 2M9 5a3 3 0 0 1 6 1v3M5 10v2a7 7 0 0 0 12 5M19 10v2M12 19v3M9 22h6M3 3l18 18" id="micIcon"></path></svg><span id="micState">Mikrofon ausgeschaltet</span></span><span class="rec-status" hidden="" id="recordState"></span></div>
+<div id="importStatus" class="mini" hidden></div><section class="panel main-chart"><div class="view-switch"><div aria-label="Ansicht" class="switch" role="group"><button aria-label="Live-Spektrogramm" aria-pressed="true" id="viewSpec" title="Live-Spektrogramm" type="button"><svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><path d="M2 5q5-4 10 0t10 0M2 10q5-4 10 0t10 0M2 15q5-4 10 0t10 0M2 20q5-4 10 0t10 0"></path></svg></button><button aria-label="Momentanes Spektrum" aria-pressed="false" id="viewSpectrum" title="Momentanes Spektrum" type="button"><svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><path d="M2 21l3-1 2-17 3 17 3-10 3 10 3-6 3 7"></path></svg></button></div><span id="viewLabel">Live-Spektrogramm (Zeitverlauf)</span><div class="pitch-mini" aria-label="Erkannte Grundfrequenz und Note"><strong id="note">–</strong><span id="hz">–</span><small id="cents">–</small></div></div><div class="chart-stack"><div id="specView"><div class="chart-wrap"><canvas aria-label="Spektrogramm: Frequenz über Zeit" id="spec"></canvas><div id="exportOverlay" hidden><div id="shadeBefore" class="export-shade"></div><div id="shadeAfter" class="export-shade"></div><button id="selStart" class="selection-handle" aria-label="Auswahlbeginn" type="button"></button><button id="selEnd" class="selection-handle" aria-label="Auswahlende" type="button"></button></div></div><div id="exportControls" hidden class="export-controls"><span id="exportRange"></span><button id="exportCancel" type="button">Abbrechen</button><button id="exportSave" type="button">WAV Export</button></div><div class="history-bar"><span id="historyLabel">0:00 · 0:00</span><button hidden id="backLive" type="button">Zum Ende <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m5 3 5 5-5 5m6-10v10"/></svg></button></div><div class="legend chart-legend"><span id="referenceLegend" hidden><span class="reference-key"></span> Referenzstimme</span><span hidden="" id="pitchLegend"><span class="key"></span> F₀</span> <span id="legendLow">−110</span><span class="gradient" id="gradient"></span><span id="legendHigh">−45 dBFS</span></div></div><div hidden="" id="spectrumView"><section class="spectrum-inner"><canvas aria-label="Aktuelles Frequenzspektrum mit optionalem Filterband" id="spectrum"></canvas><div class="spectrum-bounds"><span class="upper"><i></i>Obergrenze <b id="spectrumUpper">−45 dBFS</b></span><span class="lower"><i></i>Untergrenze <b id="spectrumLower">−110 dBFS</b></span></div><p class="mini" id="spectrumHint">Wiedergabefilter: Bereich durch Ziehen auswählen.</p></section></div><div class="calibration-pop" id="autoCal" hidden role="group" aria-label="Automatische Kalibrierung"><div><strong>Darstellung kalibrieren?</strong><small>Die ersten 3 s mit kräftigem Signal auswerten.</small></div><div class="calibration-choices"><button id="autoCalNo" type="button">Nein</button><button id="autoCalYes" type="button">Kalibrieren</button></div></div></div><details id="karaoke" class="karaoke-panel"><summary><span>Karaoke / Begleitspur</span><span id="karaokeSummary"></span></summary>
+<div class="karaoke-body">
+<div class="song-separation">
+<label class="filebtn track-file"><span>Song auswählen &amp; Gesang trennen (Beta)</span><input id="songFile" type="file" accept="audio/mpeg,audio/wav,audio/x-wav,.mp3,.wav" aria-label="Song zur automatischen Gesangstrennung auswählen"></label>
+<small>MP3 oder WAV · einmalig ca. 67 MB Modell plus Laufzeit laden. Der Song selbst bleibt auf deinem Gerät. Die Berechnung kann mehrere Minuten dauern.</small>
+<div id="songProgress" hidden><div id="songProgressLabel" class="mini" role="status" aria-live="polite">Vorbereitung …</div><progress id="songProgressBar" max="100" aria-label="Fortschritt Songtrennung"></progress></div>
+<button id="songExport" type="button" hidden>Begleitung als WAV speichern</button>
+<details class="legal-song"><summary>Lokale Verarbeitung &amp; Lizenzen</summary>
+<p>Verwende nur Dateien, die du rechtmäßig für diesen Zweck verwenden darfst. Kein Umgehen von Kopierschutz, keine öffentliche Songbibliothek. Die Erlaubnis zur privaten Bearbeitung ist nicht automatisch eine Erlaubnis zur Veröffentlichung.</p>
+<p>Die App lädt das Trennmodell und die Programmbibliotheken von externen Anbietern (Hugging Face, unpkg und jsDelivr). Die gewählte Audiodatei wird im Browser verarbeitet, nicht an einen Trennserver gesendet. Beim ersten Start ist eine Internetverbindung erforderlich.</p>
+<p><a href="https://www.npmjs.com/package/web-audio-separation" target="_blank" rel="noopener noreferrer">web-audio-separation</a> (MIT) · <a href="https://github.com/microsoft/onnxruntime/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">ONNX Runtime</a> (MIT) · Kim_Vocal_2 von Kimberley Jensen (<a href="https://github.com/KimberleyJensen/kmdx-net_music-source-separation/issues/3" target="_blank" rel="noopener noreferrer">Hinweise zur Modellnutzung</a>)</p>
+</details>
+</div>
+<div class="karaoke-imports"><label class="filebtn track-file"><span>+ Begleitung</span><input id="backingFile" type="file" accept="audio/*,.wav,.mp3,.m4a,.flac,.ogg" aria-label="Begleitspur öffnen"></label><label class="filebtn track-file"><span>+ Gesangsreferenz</span><input id="referenceFile" type="file" accept="audio/*,.wav,.mp3,.m4a,.flac,.ogg" aria-label="Isolierte Gesangsreferenz öffnen"></label></div>
+<div class="track-meta" id="backingMeta" hidden><span id="backingName"></span><label class="track-check"><input id="backingOn" type="checkbox" checked> Mithören</label><button id="removeBacking" type="button" aria-label="Begleitspur entfernen">×</button></div>
+<div class="track-meta" id="referenceMeta" hidden><span id="referenceName"></span><label class="track-check"><input id="referenceOn" type="checkbox" checked> F₀ anzeigen</label><button id="removeReference" type="button" aria-label="Referenz entfernen">×</button></div>
+<div id="trackTimeline" hidden><canvas id="tracks" aria-label="Begleitspur und Gesang, gesamte Aufnahmedauer; tippen oder ziehen zum Suchen"></canvas><input id="trackSeek" aria-label="Position auf der Begleitspur" type="range" min="0" max="0" step="0.02" value="0" class="sr-seek"><div class="track-labels"><span>0:00</span><span id="trackPosition">0:00</span><span id="trackDuration">0:00</span></div></div>
+<div id="referenceOptions" hidden><label class="track-offset">Referenzversatz (ms)<input id="referenceOffset" type="number" step="10" min="-10000" max="10000" value="0"></label><small>Positiv = Referenz später. Nutze eine isolierte, einstimmige Gesangsdatei.</small></div><div class="mini" id="karaokeMessage" role="status">Einen Song automatisch trennen oder Begleitung und isolierte Gesangsreferenz separat öffnen.</div>
+</div></details><div class="quick-controls"><div id="presetColumn"><div class="practice"><div class="head"><h2>Presets</h2><small hidden="" id="presetStatus">Darstellung frei einstellbar</small></div><div class="practice-buttons"><button aria-pressed="false" data-practice="overtone" type="button">Obertongesang</button><button aria-pressed="false" data-practice="distortion" type="button">Distortion</button><button aria-pressed="false" data-practice="twang" type="button">Twang</button><button aria-pressed="false" data-practice="vibrato" type="button">Vibrato</button><button aria-pressed="false" data-practice="melody" type="button">Melodieverlauf</button></div></div></div><div class="rail-column"><span class="rail-title">Frequenz</span><span class="rail-end">10 kHz</span><div class="quick-rail freq-rail" id="freqRail"><div class="quick-track"><div class="quick-band" id="freqBand"></div></div><button aria-label="Obere Frequenzgrenze" aria-orientation="vertical" class="quick-handle freq-upper" id="freqUpper" role="slider" type="button"></button><button aria-label="Untere Frequenzgrenze" aria-orientation="vertical" class="quick-handle freq-lower" id="freqLower" role="slider" type="button"></button></div><span class="rail-end">Hz</span><div class="freq-exact"><input aria-label="Untere Frequenz exakt in Hertz" id="freqLowExact" inputmode="numeric" step="1" type="number"/><input aria-label="Obere Frequenz exakt in Hertz" id="freqHighExact" inputmode="numeric" step="1" type="number"/></div></div><div class="rail-column time-column"><span class="rail-title">Zeit</span><span class="rail-end">15 s</span><div class="quick-rail" id="timeRail"><div class="quick-track"><div class="quick-band" id="timeBand"></div></div><button aria-label="Zeitspanne" aria-orientation="vertical" class="quick-handle" id="timeHandle" role="slider" type="button"></button></div><span class="rail-end">1 s</span></div><div class="rail-column" id="brightnessColumn"><span class="rail-title">Helligkeit</span><span class="rail-end">0 dB</span><div aria-label="Darstellungsgrenzen" class="db-control"><div class="db-rail" id="dbRail"><div class="db-track"><div class="db-band" id="dbBand"></div></div><button aria-label="Obergrenze" aria-orientation="vertical" aria-valuemax="0" aria-valuemin="-100" aria-valuenow="-45" class="db-handle high" id="dbUpper" role="slider" type="button"><svg aria-hidden="true" viewbox="0 0 20 20"><circle cx="10" cy="10" r="4"></circle><path d="M10 1v2m0 14v2M1 10h2m14 0h2M3.6 3.6 5 5m10 10 1.4 1.4m0-12.8L15 5M5 15l-1.4 1.4"></path></svg><span id="dbUpperVal">−45</span></button><button aria-label="Untergrenze" aria-orientation="vertical" aria-valuemax="-55" aria-valuemin="-145" aria-valuenow="-110" class="db-handle low" id="dbLower" role="slider" type="button"><svg aria-hidden="true" viewbox="0 0 20 20"><circle cx="10" cy="10" r="2.5"></circle><path d="M10 4v1m0 10v1M4 10h1m10 0h1M5.8 5.8l.8.8m6.8 6.8.8.8m0-8.4-.8.8m-6.8 6.8-.8.8"></path></svg><span id="dbLowerVal">−110</span></button></div><span class="db-range" id="dbSpan">65 dB</span></div></div></div><div class="view-switch axis-switch"><div aria-label="Frequenzachse" class="switch" role="group"><button aria-label="Lineare Frequenzachse" aria-pressed="false" id="axisLinear" type="button"><svg fill="none" stroke="currentColor" stroke-width="1.4" viewbox="0 0 28 28"><path d="M5 3V25M5 5H12M5 14H12M5 23H12"></path><g fill="currentColor" font-size="8" stroke="none"><text x="16" y="8">3</text><text x="16" y="17">2</text><text x="16" y="26">1</text></g></svg></button><button aria-label="Logarithmische Frequenzachse" aria-pressed="true" id="axisLog" type="button"><svg fill="none" stroke="currentColor" stroke-width="1.4" viewbox="0 0 28 28"><rect height="22" rx="1.5" width="22" x="3" y="3"></rect><path d="M10.3 16V25M17.7 16V25"></path><path d="M8 3h4.6v13H8zM15.4 3H20v13h-4.6z" fill="currentColor" stroke="none"></path></svg></button></div><span id="axisLabelText">Logarithmisch</span></div><div id="detailArea"><div class="field"><label for="detail">Farbauflösung nach Intensität</label><div aria-hidden="true" class="gradient" id="detailGradient" style="width:100%;height:24px"></div><div class="rangehead"><small>Leise</small><small>Laut</small></div><div class="rangehead" style="align-items:start;gap:12px"><small style="flex:1">Leise besser differenzieren</small><small style="flex:1;text-align:right">Laute besser differenzieren</small></div><input aria-describedby="detailVal" id="detail" max="100" min="-100" step="5" type="range" value="50"/><output aria-live="polite" for="detail" id="detailVal" style="text-align:center;color:var(--mint);font-size:12px">Lineare Farbzuordnung</output><button hidden="" id="detailReset" style="width:100%;white-space:normal" type="button">Auf linear zurücksetzen</button><small hidden="">Verteilt die Farbauflösung neu, ohne die dB-Grenzen oder das Audiosignal zu verändern.</small></div></div><div class="actions" id="actions"><button disabled="" id="analyseVibrato" type="button"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24"><path d="M2 12h3l3-7 4 14 4-14 3 7h3"></path></svg><span>Vibratoanalyse</span><small>Rate &amp; Amplitude</small></button><button id="calibrate" title="Intensitätsgrenzen einmalig anhand des sichtbaren Spektrums einstellen." type="button"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24"><path d="M5 3v18M12 3v18M19 3v18M2 8h6M9 15h6M16 10h6"></path></svg><span>Kalibrieren</span><small>Intensitätsgrenzen</small></button><button id="fitPitch" title="Frequenzachse einmalig an den sichtbaren Grundtonverlauf anpassen." type="button"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24"><path d="M15 15l6 6M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14M7 10h6M10 7v6"></path></svg><span>Grundton-Zoom</span><small>Tonhöhenverlauf</small></button></div><div class="messages" id="messages"><small aria-live="polite" id="vibStatus" role="status">Pause drücken, um Vibrato auszuwerten.</small><small aria-live="polite" id="calibrationStatus" role="status">Einmalig · Grenzen bleiben fest</small><div hidden="" id="vibResults"></div><div class="status" role="status"><span class="dot" id="dot"></span><span id="status">Bereit. Mikrofon starten oder eine lokale Audiodatei öffnen.</span></div></div><div hidden="" id="legacyControls"><input id="fmin" max="23990" min="0" step="10" type="number" value="20"/><input id="fmax" max="24000" min="50" step="50" type="number" value="5000"/><select id="scale"><option value="linear">Linear</option><option selected="" value="log">Logarithmisch</option></select><input id="seconds" max="15" min="1" step="1" type="range" value="8"/><input id="floor" max="-10" min="-145" step="1" type="range" value="-110"/><input id="ceiling" max="0" min="-135" step="1" type="range" value="-45"/><output id="secondsVal">8 s</output><output id="floorVal">−110 dBFS</output><output id="ceilingVal">−45 dBFS</output><small id="dynamicVal">Dynamikbereich: 65 dB</small></div></section><div class="filter-module"><label class="check"><input id="filter" type="checkbox"/>Frequenzfilter für Wiedergabe</label><div id="filterFields" hidden><div class="pair"><div class="field"><label for="flow">Von (Hz)</label><input id="flow" min="20" max="23980" step="10" type="number" value="800"></div><div class="field"><label for="fhigh">Bis (Hz)</label><input id="fhigh" min="40" max="24000" step="10" type="number" value="2500"></div></div><small>Nur die Wiedergabe deiner Stimme wird gefiltert, nicht Aufnahme, Begleitung oder Analyse.</small></div></div><details class="advanced"><summary>Erweiterte Einstellungen</summary><section class="panel analysis-panel"><div class="meters"><div class="meter"><span>Signalpegel RMS</span><strong id="level">–</strong><div class="levelbar"><i id="levelbar"></i></div></div></div></section><aside class="panel side">
 <section><h2>Darstellung</h2><div class="field"><label for="palette">Farbskala</label><select id="palette"><option value="heat">Glut · farbig</option><option value="gray">Graustufen</option><option value="ocean">Ozean</option></select></div><label class="check pitch-toggle"><input id="showPitch" type="checkbox"/>Grundtonlinie anzeigen</label></section>
-<section><h2>Analyse</h2><div class="field"><label for="fft">FFT-Größe</label><select id="fft"><option value="2048">2048 · schneller</option><option value="4096">4096</option><option selected="" value="8192">8192 · ausgewogen</option><option value="16384">16384 · feiner</option><option value="32768">32768 · sehr fein</option></select><small id="resolution"></small></div><div class="field"><label for="pitchRange">Suchbereich Grundton</label><select id="pitchRange"><option selected="" value="55,1200">55–1200 Hz · Gesang</option><option value="25,1200">25–1200 Hz · Subharmonische</option><option value="40,600">40–600 Hz · tiefe Stimmen</option><option value="100,2000">100–2000 Hz · hohe Stimmen</option></select></div><label class="check"><input checked="" id="showHarm" type="checkbox"/>Obertöne im Spektrum markieren</label><small>Pitch: YIN-ähnliche Differenzmethode mit Stille- und Konfidenzprüfung.</small></section>
-<section><h2>Audio &amp; Frequenzfilter</h2><div class="warning">Live-Mithören nur mit Kopfhörern. Lautsprecher können laute Rückkopplungen erzeugen.</div><label class="check"><input disabled="" id="monitor" type="checkbox"/>Live-Mikrofon mithören</label><label class="check"><input id="filter" type="checkbox"/>Bandpass für Wiedergabe</label><div class="pair"><div class="field"><label for="flow">Filter von (Hz)</label><input id="flow" max="23980" min="20" step="10" type="number" value="800"/></div><div class="field"><label for="fhigh">Filter bis (Hz)</label><input id="fhigh" max="24000" min="40" step="10" type="number" value="2500"/></div></div><div class="field"><div class="rangehead"><label for="volume">Ausgabelautstärke</label><output id="volumeVal">15 %</output></div><input id="volume" max="100" min="0" type="range" value="15"/></div><small>Der Filter verändert nur die Wiedergabe. Die Analyse und Mikrofonaufnahme bleiben ungefiltert. Bei Audiodateien erfolgt die Wiedergabe automatisch mit den gewählten Einstellungen.</small></section>
-</aside></details><p class="footer">Alle Audiodaten bleiben in diesem Browser. Keine Uploads, keine Serveranalyse, keine externen Bibliotheken. Für Mikrofonzugriff ggf. HTTPS oder localhost verwenden. Frequenzauflösung und Tonhöhenschätzung sind unterschiedliche Messgrößen.</p>
+<section><h2>Analyse</h2><div class="field"><label for="fft">Zeit- und Frequenzauflösung</label><select id="fft"><option value="2048">2048 · schneller</option><option value="4096">4096</option><option selected="" value="8192">8192 · ausgewogen</option><option value="16384">16384 · feiner</option><option value="32768">32768 · sehr fein</option></select><small id="resolution"></small></div><div class="field"><label for="pitchRange">Suchbereich Grundton</label><select id="pitchRange"><option selected="" value="55,1200">55–1200 Hz · Gesang</option><option value="25,1200">25–1200 Hz · Subharmonische</option><option value="40,600">40–600 Hz · tiefe Stimmen</option><option value="100,2000">100–2000 Hz · hohe Stimmen</option></select></div><small>Pitch: YIN-ähnliche Differenzmethode mit Stille- und Konfidenzprüfung.</small></section>
+
+</aside></details><p class="footer">Audiodaten bleiben in dieser Sitzung auf dem Gerät. Zur optionalen KI-Trennung werden nur Modell und Programmbibliotheken aus dem Internet geladen. Export: ungefilterte Stimme als Mono-WAV. Lade nur Audiodateien, die du verwenden darfst. Für das Mikrofon HTTPS oder localhost nutzen.</p>
 </main>
 <script>
 'use strict';
 const $=id=>document.getElementById(id), clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
-const RATE=50, PERIOD=1/RATE, MAX_HISTORY=RATE*60, DB_MIN=-150, DB_MAX=0;
-const audio=$('audio'), spec=$('spec'), spectrum=$('spectrum');
-let ac=null, fftNode=null, pitchNode=null, bus=null, dry=null, wet=null, output=null, filters=[], mic=null, stream=null, mediaSource=null, mode='idle', frozen=false, busy=false, sampleRate=48000, fftBytes=null, pitchData=null, history=[], lastFrame=null, lastPitch=null, lastSlot=null, rec=null, chunks=[], mediaURL=null, generation=0, raf=0;
+const RATE=50, PERIOD=1/RATE, SESSION_LIMIT=600, DB_MIN=-150, DB_MAX=0;
+const spec=$('spec'), spectrum=$('spectrum');
+let ac=null, fftNode=null, pitchNode=null, bus=null, dry=null, wet=null, output=null, filters=[], mic=null, stream=null, mode='idle', frozen=true, busy=false, sampleRate=48000, fftBytes=null, pitchData=null, history=[], lastFrame=null, lastPitch=null, lastSlot=null, generation=0, raf=0;
 let annotations=[], activePreset=null, settingPreset=false;
-let historyOffset=0, historyDrag=null, historyRedraw=0;
+let historyOffset=0, historyDrag=null, historyRedraw=0, cursor=0, bitmapStart=null;
 let autoCalState='waiting', autoCalFrames=[];
 const AUTO_CAL_LEVEL=-45, AUTO_CAL_COUNT=3*RATE;
-function windowSlots(){return Math.round(cfg.seconds*RATE);}
-function maxHistoryOffset(){return Math.max(0,history.length-windowSlots());}
-function visibleFrames(slots=windowSlots()){const end=Math.max(0,history.length-historyOffset);return history.slice(Math.max(0,end-slots),end);}
-function updateHistoryUI(){const past=historyOffset>0;const b=$('backLive');b.hidden=!past;$('historyLabel').textContent=past?'Verlauf · '+fmt(historyOffset/RATE)+' s zurück':history.length>windowSlots()?'Nach rechts wischen für Verlauf':'Verlauf · bis zu 60 s';if(!$('spectrumView').hidden)$('viewLabel').textContent=past?'Spektrum am Ende des Zeitfensters':'Momentanes Spektrum';spec.setAttribute('aria-label',past?'Spektrogramm im Verlauf, '+fmt(historyOffset/RATE)+' Sekunden zurück':'Spektrogramm: Frequenz über Zeit');}
-function setHistoryOffset(value){const next=clamp(Math.round(value),0,maxHistoryOffset());if(next===historyOffset)return;historyOffset=next;clearVibrato();updateHistoryUI();if(!historyRedraw)historyRedraw=requestAnimationFrame(()=>{historyRedraw=0;rebuildBitmap();drawAll()});}
-function jumpLive(){setHistoryOffset(0);}
+let vocalChunks=[], vocalSamples=0, captureNode=null, captureMute=null, writeSample=0, clockPosition=0, clockTime=0, playNodes=[], voiceSource=null, backingSource=null, backing=null, reference=null, referenceToken=0, importToken=0, voiceRevision=0, cachedVoice=null, cachedRevision=-1, overviewVoice=[], selection=null, exportDragging=null, wasPlaying=false, backingMix=null;
+const voiceSeconds=()=>vocalSamples/sampleRate;
+const timelineEnd=()=>Math.min(SESSION_LIMIT,Math.max(voiceSeconds(),backing?.duration||0,reference?reference.duration+refOffset():0,mode==='mic'?cursor:0));
+const refOffset=()=>clamp(Number($('referenceOffset').value)||0,-10000,10000)/1000;
+const lookAhead=()=>cfg.seconds*.125;
+function windowSlots(){return Math.round(cfg.seconds*RATE)}
+function viewStart(){return Math.floor((cursor-cfg.seconds+lookAhead())*RATE+1e-5)/RATE}
+function firstSlot(){return Math.round(viewStart()*RATE)}
+function visibleFrames(slots=windowSlots()){const st=firstSlot();return Array.from({length:slots},(_,i)=>history[st+i]||null)}
+function maxHistoryOffset(){return Math.round(timelineEnd()*RATE)}
+function timeText(t,decimal=false){const n=Math.max(0,Math.round(t*(decimal?10:1))),sec=decimal?Math.floor(n/10):n;return Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0')+(decimal?','+n%10:'')}
+function currentFrame(){if(mode==='mic'&&!frozen&&lastFrame)return lastFrame;const idx=Math.max(0,Math.floor(cursor*RATE));for(let i=idx;i>=Math.max(0,idx-20);i--)if(history[i])return history[i];return null}
+function updateHistoryUI(){const end=timelineEnd();historyOffset=Math.max(0,Math.round((end-cursor)*RATE));$('historyLabel').textContent=timeText(cursor,true)+' / '+timeText(end,true);$('backLive').hidden=true;if(!$('spectrumView').hidden)$('viewLabel').textContent='Spektrum an der aktuellen Position';updateTrackUI();}
+function setHistoryOffset(value){seekTo(timelineEnd()-value/RATE);}
+function jumpLive(){seekTo(timelineEnd());}
+
 function dismissAutoCal(){autoCalState='done';autoCalFrames=[];$('autoCal').hidden=true;}
 function offerAutoCal(frame){if(mode!=='mic'||autoCalState!=='waiting'||frame.db<AUTO_CAL_LEVEL)return;autoCalFrames.push(frame);if(autoCalFrames.length<AUTO_CAL_COUNT)return;const result=visibleCalibration(autoCalFrames,cfg.min,cfg.max);if(!result){autoCalFrames=[];return;}autoCalState='offered';$('autoCal').hidden=false;}
 
-let cfg={min:0,max:5000,scale:'linear',palette:'heat',seconds:8,floor:-110,ceiling:-45,detail:0,showPitch:false,showHarm:true,plow:55,phigh:1200,flow:800,fhigh:2500};
+let cfg={min:0,max:5000,scale:'linear',palette:'heat',seconds:8,floor:-110,ceiling:-45,detail:0,showPitch:false,showHarm:false,plow:55,phigh:1200,flow:800,fhigh:2500};
 let geom=null, sgeom=null, bitmap=document.createElement('canvas'), bctx=bitmap.getContext('2d',{alpha:false}), rowMap=[], lookup=[], bitmapCount=0, drag=null;
 const palettes={heat:[[8,13,25],[52,58,131],[166,59,145],[239,116,64],[255,218,117],[255,251,233]],gray:[[6,10,16],[255,255,255]],ocean:[[5,13,24],[28,49,111],[32,134,170],[64,230,191],[246,255,218]]};
 function setStatus(msg,kind=''){ $('status').textContent=msg; $('dot').className='dot '+kind; }
 function setControlLabel(id,label,pressed){const b=$(id);b.title=label;b.setAttribute('aria-label',label);b.setAttribute('aria-pressed',String(pressed));}
-function isLive(){return !frozen&&(mode==='mic'||(mode==='file'&&!audio.paused&&!audio.ended));}
+function isLive(){return !frozen&&(mode==='mic'||mode==='play');}
 function sessionStatus(){const live=isLive(),micOn=live&&mode==='mic'&&!!stream?.getAudioTracks().some(t=>t.enabled&&t.readyState==='live');
- $('viewState').textContent=live?'Live-Spektrogramm,':'Bild angehalten,';
+ $('viewState').textContent=micOn?'Live-Spektrogramm,':mode==='play'?'Wiedergabe,':'Bild angehalten,';
  $('viewIcon').setAttribute('d',live?'M3 12h2l2-6 4 12 3-10 3 4h4':'M9 5v14M15 5v14');
  $('micState').textContent=micOn?'Mikrofon aktiv':'Mikrofon ausgeschaltet';
  $('micIcon').setAttribute('d',micOn?'M9 6a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0zM5 10v2a7 7 0 0 0 14 0v-2M12 19v3M9 22h6':'M9 9v3a3 3 0 0 0 5 2M9 5a3 3 0 0 1 6 1v3M5 10v2a7 7 0 0 0 12 5M19 10v2M12 19v3M9 22h6M3 3l18 18');
  $('viewState').parentElement.classList.toggle('active',live);$('micState').parentElement.classList.toggle('active',micOn);
- const rs=$('recordState');rs.hidden=!rec;rs.classList.toggle('paused',rec?.state==='paused');rs.textContent=rec?.state==='paused'?'• Aufnahme pausiert':rec?.state==='inactive'?'Aufnahme wird gespeichert …':'● Aufnahme läuft';
+ $('recordState').hidden=!micOn;$('recordState').textContent=micOn?'● Aufnahme läuft':'';
 }
-function setButtons(){const live=isLive(),recording=!!rec&&rec.state!=='inactive';$('analyseVibrato').disabled=!frozen; $('start').disabled=busy;setControlLabel('start',live?'Messung pausieren':'Messung starten oder fortsetzen',live);$('startCaption').textContent=live?'Pause':'Start';$('monitor').disabled=mode!=='mic'||frozen; $('record').disabled=busy||!window.MediaRecorder||!!rec&&rec.state==='inactive';setControlLabel('record',recording?'Aufnahme beenden':'Aufnahme starten',recording);$('recordCaption').textContent='Aufnahme';$('record').classList.toggle('recording',recording);$('record').classList.toggle('rec-paused',rec?.state==='paused');$('toMic').hidden=mode!=='file';$('toMic').disabled=busy;sessionStatus();}
-function fmt(x){return new Intl.NumberFormat('de-DE',{maximumFractionDigits:1}).format(x)}
+function setButtons(){for(const id of ['songFile','backingFile','referenceFile','file','songExport','removeBacking','removeReference'])$(id).disabled=busy;const recording=mode==='mic'&&!frozen,playing=mode==='play'&&!frozen;$('analyseVibrato').disabled=!frozen;$('start').disabled=busy||(!playing&&timelineEnd()<=0);setControlLabel('start',playing?'Wiedergabe pausieren':'Wiedergabe starten',playing);$('startCaption').textContent=playing?'Pause':'Play';$('record').disabled=busy;setControlLabel('record',recording?'Aufnahme pausieren':'Aufnahme starten oder fortsetzen',recording);$('recordCaption').textContent='Aufnahme';$('record').classList.toggle('recording',recording);$('record').classList.remove('rec-paused');$('export').disabled=!voiceSeconds()||busy;sessionStatus();}
+
+const fmtNumber=new Intl.NumberFormat('de-DE',{maximumFractionDigits:1});function fmt(x){return fmtNumber.format(x)}
 function nyquist(){return sampleRate/2;}
 function readConfig(changed=''){
  const oldPitchRange=cfg.plow+','+cfg.phigh;
@@ -103,13 +153,13 @@ function readConfig(changed=''){
  const audioLimit=Math.floor(nyquist()); let lo=clamp(Number($('flow').value)||20,20,audioLimit-20),hi=clamp(Number($('fhigh').value)||2500,40,audioLimit-1);
  if(hi<lo+10){if(changed==='fhigh')lo=hi-10;else hi=Math.min(audioLimit-1,lo+10)}
  $('flow').value=lo;$('fhigh').value=hi;$('flow').max=audioLimit-20;$('fhigh').max=audioLimit-1;
- Object.assign(cfg,{min,max,scale:$('scale').value,palette:$('palette').value,seconds:+$('seconds').value,floor:+$('floor').value,ceiling:+$('ceiling').value,detail:+$('detail').value,showPitch:$('showPitch').checked,showHarm:$('showHarm').checked,flow:lo,fhigh:hi});
+ Object.assign(cfg,{min,max,scale:$('scale').value,palette:$('palette').value,seconds:+$('seconds').value,floor:+$('floor').value,ceiling:+$('ceiling').value,detail:+$('detail').value,showPitch:$('showPitch').checked,showHarm:false,flow:lo,fhigh:hi});
  if(cfg.ceiling<cfg.floor+10){if(changed==='ceiling')cfg.ceiling=cfg.floor+10;else cfg.floor=cfg.ceiling-10;} $('floor').value=cfg.floor;$('ceiling').value=cfg.ceiling;
  [cfg.plow,cfg.phigh]=$('pitchRange').value.split(',').map(Number);
  if(oldPitchRange!==cfg.plow+','+cfg.phigh)lastPitch=null;
- $('secondsVal').textContent=cfg.seconds+' s';$('floorVal').textContent=cfg.floor+' dBFS';$('ceilingVal').textContent=cfg.ceiling+' dBFS';$('detailVal').textContent=cfg.detail===0?'Lineare Farbzuordnung':(cfg.detail<0?'Höhere Farbauflösung leiser Anteile':'Höhere Farbauflösung lauter Anteile')+' · '+Math.abs(cfg.detail)+' %';$('detail').setAttribute('aria-valuetext',$('detailVal').textContent);$('dynamicVal').textContent='Dynamikbereich: '+(cfg.ceiling-cfg.floor)+' dB';$('volumeVal').textContent=$('volume').value+' %';
+ $('secondsVal').textContent=cfg.seconds+' s';$('floorVal').textContent=cfg.floor+' dBFS';$('ceilingVal').textContent=cfg.ceiling+' dBFS';$('detailVal').textContent=cfg.detail===0?'Lineare Farbzuordnung':(cfg.detail<0?'Höhere Farbauflösung leiser Anteile':'Höhere Farbauflösung lauter Anteile')+' · '+Math.abs(cfg.detail)+' %';$('detail').setAttribute('aria-valuetext',$('detailVal').textContent);$('dynamicVal').textContent='Dynamikbereich: '+(cfg.ceiling-cfg.floor)+' dB';$('filterFields').hidden=!$('filter').checked;
  $('pitchLegend').hidden=!cfg.showPitch;$('legendLow').textContent=cfg.floor;$('legendHigh').textContent=cfg.ceiling+' dBFS';
- historyOffset=clamp(historyOffset,0,maxHistoryOffset());updateHistoryUI();updateDbRail(); updateQuickControls();
+ updateHistoryUI();updateDbRail(); updateQuickControls();
  const gradient='linear-gradient(90deg,'+Array.from({length:65},(_,i)=>'rgb('+colorAt(i/64).join(',')+') '+(i/64*100)+'%').join(',')+')';$('gradient').style.background=gradient;$('detailGradient').style.background=gradient;
  const size=+$('fft').value; $('resolution').textContent=fmt(sampleRate/size)+' Hz pro FFT-Bin · '+Math.round(size/sampleRate*1000)+' ms Analysefenster';
  updateOutput();
@@ -120,7 +170,7 @@ function visibleCalibration(frames,minHz,maxHz){
  const toDb=v=>DB_MIN+(DB_MAX-DB_MIN)*v/255;
  for(const frame of frames){
   if(!frame?.bins)continue;
-  const b=frame.bins, step=frame.sr/(2*b.length), f0=frame.pitch;
+  const b=frame.bins, step=(frame.step||frame.sr/(2*b.length)), f0=frame.pitch;
   const first=Math.max(0,Math.ceil(minHz/step)), last=Math.min(b.length-1,Math.floor(maxHz/step));
   for(let i=first;i<=last;i++)strongest=Math.max(strongest,toDb(b[i]));
   if(!(f0>0)||f0/step<5)continue;
@@ -162,45 +212,523 @@ function applyCalibration(result){
 }
 function hzAt(t){return cfg.scale==='log'?cfg.min*Math.pow(cfg.max/cfg.min,t):cfg.min+(cfg.max-cfg.min)*t}
 function posHz(f){return cfg.scale==='log'?Math.log(f/cfg.min)/Math.log(cfg.max/cfg.min):(f-cfg.min)/(cfg.max-cfg.min)}
-function resetHistory(){clearVibrato();$('calibrationStatus').textContent='Einmalig · Grenzen bleiben fest';history=[];historyOffset=0;if(autoCalState==='waiting')autoCalFrames=[];else if(autoCalState==='offered')dismissAutoCal();lastFrame=null;lastPitch=null;lastSlot=null;updateHistoryUI();updateMeters(null);rebuildBitmap();drawAll()}
+function resetHistory(){history=[];vocalChunks=[];vocalSamples=0;voiceRevision++;cachedVoice=null;overviewVoice=[];cursor=0;historyOffset=0;bitmapStart=null;autoCalState='waiting';autoCalFrames=[];$('autoCal').hidden=true;clearVibrato();$('calibrationStatus').textContent='Einmalig · Grenzen bleiben fest';lastFrame=null;lastPitch=null;lastSlot=null;selection=null;updateHistoryUI();updateMeters(null);rebuildBitmap();drawAll();setButtons();}
 function sizeCanvas(c){const r=c.getBoundingClientRect(), d=Math.min(2,window.devicePixelRatio||1);const w=Math.max(1,Math.round(r.width*d)),h=Math.max(1,Math.round(r.height*d));if(c.width!==w||c.height!==h){c.width=w;c.height=h}const x=c.getContext('2d');x.setTransform(d,0,0,d,0,0);return {ctx:x,w:w/d,h:h/d};}
 function resize(){if(spec.clientWidth){const a=sizeCanvas(spec);geom={...a,x:cfg.scale==='log'?27:42,y:12,pw:Math.max(1,a.w-(cfg.scale==='log'?62:54)),ph:Math.max(1,a.h-42)};rebuildBitmap();}if(spectrum.clientWidth){const b=sizeCanvas(spectrum);sgeom={...b,x:48,y:13,pw:Math.max(1,b.w-60),ph:Math.max(1,b.h-41)};}drawAll()}
 function colorAt(x){const stops=palettes[cfg.palette],gamma=Math.pow(3,cfg.detail/100),t=Math.pow(clamp(x,0,1),gamma)*(stops.length-1),j=Math.min(stops.length-2,Math.floor(t)),p=t-j;return stops[j].map((c,k)=>Math.round(c+(stops[j+1][k]-c)*p));}
-function rebuildBitmap(){if(!geom)return;bitmap.width=windowSlots();bitmap.height=Math.max(1,Math.min(800,Math.round(geom.ph)));const h=bitmap.height,w=bitmap.width;rowMap=Array.from({length:h},(_,y)=>[hzAt(1-(y+1)/h),hzAt(1-y/h)]);lookup=Array.from({length:256},(_,i)=>colorAt((DB_MIN+(DB_MAX-DB_MIN)*i/255-cfg.floor)/(cfg.ceiling-cfg.floor)));const frames=visibleFrames(w),blank=w-frames.length,image=bctx.createImageData(w,h),data=image.data;for(let y=0;y<h;y++){const [lo,hi]=rowMap[y];for(let x=0;x<w;x++){const col=lookup[x<blank?0:binPower(frames[x-blank],lo,hi)],i=(y*w+x)*4;data[i]=col[0];data[i+1]=col[1];data[i+2]=col[2];data[i+3]=255;}}bctx.putImageData(image,0,0);bitmapCount=frames.length;}
-function binPower(f,lo,hi){if(!f||!f.bins)return 0;const b=f.bins,step=f.sr/(b.length*2),a=clamp(lo/step,0,b.length-1),z=clamp(hi/step,0,b.length-1);if(z-a<1){const p=(a+z)/2,i=Math.floor(p);return Math.round(b[i]+((b[Math.min(i+1,b.length-1)]-b[i])*(p-i)))}let peak=0;for(let i=Math.ceil(a);i<=Math.floor(z);i++)peak=Math.max(peak,b[i]);return peak;}
-function appendBitmap(f){if(!bitmap.width||!bitmap.height)return;const w=bitmap.width,h=bitmap.height;if(w>1)bctx.drawImage(bitmap,1,0,w-1,h,0,0,w-1,h);const image=bctx.createImageData(1,h);for(let y=0;y<h;y++){const c=lookup[binPower(f,...rowMap[y])],i=y*4;image.data[i]=c[0];image.data[i+1]=c[1];image.data[i+2]=c[2];image.data[i+3]=255}bctx.putImageData(image,w-1,0);bitmapCount=Math.min(w,bitmapCount+1)}
+function rebuildBitmap(){if(!geom)return;bitmap.width=windowSlots();bitmap.height=Math.max(1,Math.min(800,Math.round(geom.ph)));const h=bitmap.height,w=bitmap.width;rowMap=Array.from({length:h},(_,y)=>[hzAt(1-(y+1)/h),hzAt(1-y/h)]);lookup=Array.from({length:256},(_,i)=>colorAt((DB_MIN+(DB_MAX-DB_MIN)*i/255-cfg.floor)/(cfg.ceiling-cfg.floor)));const st=firstSlot(),image=bctx.createImageData(w,h),data=image.data;for(let y=0;y<h;y++){const [lo,hi]=rowMap[y];for(let x=0;x<w;x++){const col=lookup[binPower(history[st+x],lo,hi)],i=(y*w+x)*4;data[i]=col[0];data[i+1]=col[1];data[i+2]=col[2];data[i+3]=255;}}bctx.putImageData(image,0,0);bitmapStart=st;bitmapCount=w}
+function binPower(f,lo,hi){if(!f||!f.bins)return 0;const b=f.bins,step=f.step||f.sr/(b.length*2);if(lo>=(b.length-1)*step)return 0;const a=clamp(lo/step,0,b.length-1),z=clamp(hi/step,0,b.length-1);if(z-a<1){const p=(a+z)/2,i=Math.floor(p);return Math.round(b[i]+((b[Math.min(i+1,b.length-1)]-b[i])*(p-i)))}let peak=0;for(let i=Math.ceil(a);i<=Math.floor(z);i++)peak=Math.max(peak,b[i]);return peak;}
+function paintColumn(slot){const x=slot-bitmapStart;if(x<0||x>=bitmap.width||!rowMap.length)return;const h=bitmap.height,image=bctx.createImageData(1,h),f=history[slot];for(let y=0;y<h;y++){const c=lookup[binPower(f,...rowMap[y])],i=y*4;image.data.set(c,i);image.data[i+3]=255;}bctx.putImageData(image,x,0)}
+function syncBitmap(changed){if(!geom)return;const st=firstSlot(),w=bitmap.width,h=bitmap.height,d=st-bitmapStart;if(bitmapStart===null||w!==windowSlots()||d<0||d>=w||d>Math.ceil(RATE/2)){rebuildBitmap();return;}if(d>0){bctx.drawImage(bitmap,d,0,w-d,h,0,0,w-d,h);bitmapStart=st;for(let i=w-d;i<w;i++)paintColumn(st+i);}if(Number.isInteger(changed))paintColumn(changed);}
+
 function ticks(target){let range=cfg.max-cfg.min;if(cfg.scale==='log'){let values=[];for(let p=Math.floor(Math.log10(cfg.min));p<=Math.ceil(Math.log10(cfg.max));p++)for(let m of [1,2,5]){let f=m*10**p;if(f>=cfg.min&&f<=cfg.max)values.push(f)}return values;}const raw=range/target,p=10**Math.floor(Math.log10(raw));let step=[1,2,2.5,5,10].map(v=>v*p).find(v=>v>=raw)||10*p;const vals=[];for(let f=Math.ceil(cfg.min/step)*step;f<=cfg.max+1e-6;f+=step)vals.push(f);return vals}
 function axisLabel(f){return f>=1000?fmt(f/1000)+'k':fmt(f)}
-function drawSpec(){if(!geom||$('specView').hidden)return;geom.x=cfg.scale==='log'?27:42;geom.pw=Math.max(1,geom.w-(cfg.scale==='log'?62:54));const {ctx:c,w,h,x,y,pw,ph}=geom;c.clearRect(0,0,w,h);c.fillStyle='#0a1019';c.fillRect(0,0,w,h);c.imageSmoothingEnabled=false;c.drawImage(bitmap,x,y,pw,ph);c.font='11px system-ui';c.lineWidth=1;c.textBaseline='middle';c.textAlign='right';if(cfg.scale==='log')drawPianoAxis(c,x,y,pw,ph);else{let prev=Infinity;for(const f of ticks(Math.floor(ph/50))){const yy=y+ph*(1-posHz(f));if(prev-yy<14)continue;prev=yy;c.strokeStyle='#c2d0e020';c.beginPath();c.moveTo(x,yy+.5);c.lineTo(x+pw,yy+.5);c.stroke();c.fillStyle='#a5b4c6';c.fillText(axisLabel(f),x-7,yy)}}c.textAlign='center';c.textBaseline='top';const st=cfg.seconds<=6?1:cfg.seconds<=12?2:5;for(let t=0;t<=cfg.seconds;t+=st){const xx=x+pw*(1-t/cfg.seconds);c.strokeStyle='#c2d0e022';c.beginPath();c.moveTo(xx,y);c.lineTo(xx,y+ph);c.stroke();c.fillStyle='#a5b4c6';c.fillText(t+historyOffset/RATE===0?'0 s':'−'+fmt(t+historyOffset/RATE)+' s',clamp(xx,19,w-20),y+ph+8)}c.textAlign='left';c.fillStyle='#a5b4c6';if(cfg.scale!=='log')c.fillText('Hz',7,3);if(cfg.showPitch){const a=visibleFrames(bitmap.width);c.save();c.beginPath();c.rect(x,y,pw,ph);c.clip();c.lineJoin='round';c.lineCap='round';c.strokeStyle='#68f8d2';c.lineWidth=1.8;c.shadowColor='#081519';c.shadowBlur=3;c.beginPath();let prior=false;for(let i=0;i<a.length;i++){const f=a[i]?.pitch,xx=x+pw*(bitmap.width-a.length+i+.5)/bitmap.width;if(f&&f>=cfg.min&&f<=cfg.max){const yy=y+ph*(1-posHz(f));if(prior)c.lineTo(xx,yy);else{c.moveTo(xx,yy);c.lineTo(xx+.2,yy)}prior=true}else prior=false;}c.stroke();c.restore()}drawVibrato(c,x,y,pw,ph)}
-function drawSpectrum(){if(!sgeom||$('spectrumView').hidden)return;const shownFrame=historyOffset?visibleFrames().at(-1):lastFrame;const {ctx:c,w,h,x,y,pw,ph}=sgeom;c.clearRect(0,0,w,h);c.fillStyle='#0a1019';c.fillRect(0,0,w,h);const top=0,bottom=-145;const dbY=db=>y+ph*(1-clamp((db-bottom)/(top-bottom),0,1));c.fillStyle='#61f0c70d';c.fillRect(x,dbY(cfg.ceiling),pw,dbY(cfg.floor)-dbY(cfg.ceiling));c.font='10px system-ui';c.textBaseline='middle';c.textAlign='right';for(let d=Math.ceil(bottom/20)*20;d<=top;d+=20){let yy=dbY(d);c.strokeStyle='#c2d0e020';c.beginPath();c.moveTo(x,yy);c.lineTo(x+pw,yy);c.stroke();c.fillStyle='#9aabbe';c.fillText(d+' dB',x-4,yy)}c.textAlign='center';c.textBaseline='top';let last=-Infinity;for(const f of ticks(Math.floor(pw/80))){let xx=x+pw*posHz(f);if(xx-last<35)continue;last=xx;c.strokeStyle='#c2d0e018';c.beginPath();c.moveTo(xx,y);c.lineTo(xx,y+ph);c.stroke();c.fillStyle='#9aabbe';c.fillText(axisLabel(f)+' Hz',clamp(xx,23,w-23),y+ph+7)}c.save();c.beginPath();c.rect(x,y,pw,ph);c.clip();if($('filter').checked||drag){let low=drag?Math.min(drag.a,drag.b):cfg.flow,high=drag?Math.max(drag.a,drag.b):cfg.fhigh;const a=x+pw*clamp(posHz(Math.max(cfg.min,low)),0,1),b=x+pw*clamp(posHz(Math.max(cfg.min,high)),0,1);c.fillStyle='#61f0c721';c.fillRect(a,y,b-a,ph);c.strokeStyle='#61f0c788';c.strokeRect(a,y,b-a,ph)}if(shownFrame?.bins){c.beginPath();c.moveTo(x,y+ph);for(let i=0;i<=Math.ceil(pw);i++){const lo=hzAt(clamp((i-.5)/pw,0,1)),hi=hzAt(clamp((i+.5)/pw,0,1));let v=binPower(shownFrame,lo,hi),db=DB_MIN+(DB_MAX-DB_MIN)*v/255;c.lineTo(x+i,dbY(db))}c.lineTo(x+pw,y+ph);c.closePath();const g=c.createLinearGradient(0,y,0,y+ph);g.addColorStop(0,'#ffc26b66');g.addColorStop(1,'#ffc26b08');c.fillStyle=g;c.fill();c.strokeStyle='#ffc26b';c.lineWidth=1.2;c.stroke();if(cfg.showHarm&&shownFrame.pitch){const f0=shownFrame.pitch;let lastX=-100;for(let n=Math.max(1,Math.ceil(cfg.min/f0));n<=Math.min(100,Math.floor(cfg.max/f0));n++){let xx=x+pw*posHz(n*f0);c.strokeStyle=n===1?'#61f0c7':'#98b5c77a';c.setLineDash([3,4]);c.beginPath();c.moveTo(xx,y+13);c.lineTo(xx,y+ph);c.stroke();c.setLineDash([]);if(xx-lastX>25){c.fillStyle=n===1?'#61f0c7':'#c1d0df';c.fillText(n===1?'F₀':'H'+n,xx,y+1);lastX=xx}}}}for(const [db,col] of [[cfg.ceiling,'#ffc26b'],[cfg.floor,'#61f0c7']]){c.strokeStyle=col;c.lineWidth=1.5;c.setLineDash([5,4]);c.beginPath();c.moveTo(x,dbY(db));c.lineTo(x+pw,dbY(db));c.stroke();}c.setLineDash([]);c.restore();}
+function drawSpec(){if(!geom||$('specView').hidden)return;geom.x=cfg.scale==='log'?27:42;geom.pw=Math.max(1,geom.w-(cfg.scale==='log'?62:54));const {ctx:c,w,h,x,y,pw,ph}=geom,st=viewStart();c.clearRect(0,0,w,h);c.fillStyle='#0a1019';c.fillRect(0,0,w,h);c.imageSmoothingEnabled=false;c.drawImage(bitmap,x,y,pw,ph);c.font='11px system-ui';c.lineWidth=1;c.textBaseline='middle';c.textAlign='right';if(cfg.scale==='log')drawPianoAxis(c,x,y,pw,ph);else{let prev=Infinity;for(const f of ticks(Math.floor(ph/50))){const yy=y+ph*(1-posHz(f));if(prev-yy<14)continue;prev=yy;c.strokeStyle='#c2d0e020';c.beginPath();c.moveTo(x,yy+.5);c.lineTo(x+pw,yy+.5);c.stroke();c.fillStyle='#a5b4c6';c.fillText(axisLabel(f),x-7,yy)}}c.textAlign='center';c.textBaseline='top';const step=cfg.seconds<=3?.5:cfg.seconds<=6?1:cfg.seconds<=12?2:5;for(let t=Math.max(0,Math.ceil(st/step)*step);t<=st+cfg.seconds+1e-7;t+=step){const xx=x+pw*(t-st)/cfg.seconds;c.strokeStyle='#c2d0e022';c.beginPath();c.moveTo(xx,y);c.lineTo(xx,y+ph);c.stroke();c.fillStyle='#a5b4c6';c.fillText(timeText(t,step<1),clamp(xx,19,w-20),y+ph+8)}if(cfg.scale!=='log'){c.textAlign='left';c.fillText('Hz',7,3)}
+ const line=(get,color,lw)=>{c.save();c.beginPath();c.rect(x,y,pw,ph);c.clip();c.lineJoin='round';c.lineCap='round';c.strokeStyle=color;c.lineWidth=lw;c.shadowColor='#081519';c.shadowBlur=2;c.beginPath();let prior=false;for(let i=0;i<windowSlots();i++){const f=get(firstSlot()+i),xx=x+pw*(i+.5)/windowSlots();if(f&&f>=cfg.min&&f<=cfg.max){const yy=y+ph*(1-posHz(f));if(prior)c.lineTo(xx,yy);else{c.moveTo(xx,yy);c.lineTo(xx+.2,yy)}prior=true}else prior=false;}c.stroke();c.restore()};
+ if(cfg.showPitch)line(i=>history[i]?.pitch,'#68f8d2',1.8);
+ if(reference?.pitch&&$('referenceOn').checked)line(i=>reference.pitch[Math.round((i/RATE-refOffset())*RATE)],'#a5e8ff',2.2);
+ drawVibrato(c,x,y,pw,ph);
+ const px=x+clamp((cursor-st)/cfg.seconds,0,1)*pw;c.save();c.strokeStyle='#b9e8e9';c.lineWidth=1;c.beginPath();c.moveTo(px,y);c.lineTo(px,y+ph);c.stroke();const label=timeText(cursor,true);c.font='10px system-ui';c.textAlign=px-x<42?'left':'right';c.textBaseline='top';const tx=px-x<42?px+4:px-4;const tw=c.measureText(label).width+8;c.fillStyle='#10191de8';c.fillRect(c.textAlign==='left'?tx-3:tx-tw+3,y+3,tw,15);c.fillStyle='#c4eeef';c.fillText(label,tx,y+5);c.restore();
+ updateSelectionUI();
+}
+
+function drawSpectrum(){if(!sgeom||$('spectrumView').hidden)return;const shownFrame=currentFrame();const {ctx:c,w,h,x,y,pw,ph}=sgeom;c.clearRect(0,0,w,h);c.fillStyle='#0a1019';c.fillRect(0,0,w,h);const top=0,bottom=-145;const dbY=db=>y+ph*(1-clamp((db-bottom)/(top-bottom),0,1));c.fillStyle='#61f0c70d';c.fillRect(x,dbY(cfg.ceiling),pw,dbY(cfg.floor)-dbY(cfg.ceiling));c.font='10px system-ui';c.textBaseline='middle';c.textAlign='right';for(let d=Math.ceil(bottom/20)*20;d<=top;d+=20){let yy=dbY(d);c.strokeStyle='#c2d0e020';c.beginPath();c.moveTo(x,yy);c.lineTo(x+pw,yy);c.stroke();c.fillStyle='#9aabbe';c.fillText(d+' dB',x-4,yy)}c.textAlign='center';c.textBaseline='top';let last=-Infinity;for(const f of ticks(Math.floor(pw/80))){let xx=x+pw*posHz(f);if(xx-last<35)continue;last=xx;c.strokeStyle='#c2d0e018';c.beginPath();c.moveTo(xx,y);c.lineTo(xx,y+ph);c.stroke();c.fillStyle='#9aabbe';c.fillText(axisLabel(f)+' Hz',clamp(xx,23,w-23),y+ph+7)}c.save();c.beginPath();c.rect(x,y,pw,ph);c.clip();if($('filter').checked||drag){let low=drag?Math.min(drag.a,drag.b):cfg.flow,high=drag?Math.max(drag.a,drag.b):cfg.fhigh;const a=x+pw*clamp(posHz(Math.max(cfg.min,low)),0,1),b=x+pw*clamp(posHz(Math.max(cfg.min,high)),0,1);c.fillStyle='#61f0c721';c.fillRect(a,y,b-a,ph);c.strokeStyle='#61f0c788';c.strokeRect(a,y,b-a,ph)}if(shownFrame?.bins){c.beginPath();c.moveTo(x,y+ph);for(let i=0;i<=Math.ceil(pw);i++){const lo=hzAt(clamp((i-.5)/pw,0,1)),hi=hzAt(clamp((i+.5)/pw,0,1));let v=binPower(shownFrame,lo,hi),db=DB_MIN+(DB_MAX-DB_MIN)*v/255;c.lineTo(x+i,dbY(db))}c.lineTo(x+pw,y+ph);c.closePath();const g=c.createLinearGradient(0,y,0,y+ph);g.addColorStop(0,'#ffc26b66');g.addColorStop(1,'#ffc26b08');c.fillStyle=g;c.fill();c.strokeStyle='#ffc26b';c.lineWidth=1.2;c.stroke();if(cfg.showHarm&&shownFrame.pitch){const f0=shownFrame.pitch;let lastX=-100;for(let n=Math.max(1,Math.ceil(cfg.min/f0));n<=Math.min(100,Math.floor(cfg.max/f0));n++){let xx=x+pw*posHz(n*f0);c.strokeStyle=n===1?'#61f0c7':'#98b5c77a';c.setLineDash([3,4]);c.beginPath();c.moveTo(xx,y+13);c.lineTo(xx,y+ph);c.stroke();c.setLineDash([]);if(xx-lastX>25){c.fillStyle=n===1?'#61f0c7':'#c1d0df';c.fillText(n===1?'F₀':'H'+n,xx,y+1);lastX=xx}}}}for(const [db,col] of [[cfg.ceiling,'#ffc26b'],[cfg.floor,'#61f0c7']]){c.strokeStyle=col;c.lineWidth=1.5;c.setLineDash([5,4]);c.beginPath();c.moveTo(x,dbY(db));c.lineTo(x+pw,dbY(db));c.stroke();}c.setLineDash([]);c.restore();}
 function drawAll(){drawSpec();drawSpectrum()}
 // YIN-style cumulative mean-normalized difference; anti-alias by averaging decimation groups.
 let dsBuf=new Float32Array(4096), yinBuf=new Float32Array(2048);
 function detectPitch(data,sr,low,high){let sum=0,sq=0;for(const a of data){sum+=a;sq+=a*a}let mean=sum/data.length,rms=Math.sqrt(Math.max(0,sq/data.length-mean*mean)),db=20*Math.log10(Math.max(rms,1e-9));if(db< -58)return {pitch:null,db,confidence:0};const dec=Math.max(1,Math.floor(sr/12000)),rate=sr/dec,n=Math.floor(data.length/dec);if(dsBuf.length<n)dsBuf=new Float32Array(n);for(let i=0;i<n;i++){let s=0;for(let j=0;j<dec;j++)s+=data[i*dec+j]-mean;dsBuf[i]=s/dec}const minLag=Math.max(2,Math.floor(rate/high)),maxLag=Math.min(Math.ceil(rate/low)+1,Math.floor(n/2));const win=n-maxLag;if(maxLag<=minLag||win<32)return{pitch:null,db,confidence:0};if(yinBuf.length<=maxLag)yinBuf=new Float32Array(maxLag+2);yinBuf[0]=1;let running=0,best=minLag;for(let t=1;t<=maxLag;t++){let d=0;for(let i=0;i<win;i++){const v=dsBuf[i]-dsBuf[i+t];d+=v*v}running+=d;yinBuf[t]=running>0?d*t/running:1;if(t>=minLag&&yinBuf[t]<yinBuf[best])best=t}let lag=0;for(let t=minLag;t<maxLag;t++){if(yinBuf[t]<.15){while(t+1<=maxLag&&yinBuf[t+1]<yinBuf[t])t++;lag=t;break}}if(!lag&&yinBuf[best]<.23)lag=best;if(!lag)return{pitch:null,db,confidence:0};let correction=0;if(lag>1&&lag<maxLag){const a=yinBuf[lag-1],b=yinBuf[lag],c=yinBuf[lag+1],den=a-2*b+c;if(Math.abs(den)>1e-8)correction=clamp(.5*(a-c)/den,-.5,.5)}const pitch=rate/(lag+correction);return{pitch:pitch>=low*.98&&pitch<=high*1.02?pitch:null,db,confidence:1-yinBuf[lag]};}
 function updateMeters(f){const p=f?.pitch;if(p){const m=69+12*Math.log2(p/440),n=Math.round(m),ct=Math.round((m-n)*100),names=['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','H'];$('hz').textContent=fmt(p)+' Hz';$('note').textContent=names[((n%12)+12)%12]+(Math.floor(n/12)-1);$('cents').textContent=(ct>0?'+':'')+ct+' ct';}else{$('hz').textContent='–';$('note').textContent='–';$('cents').textContent='–'}$('level').textContent=f?Math.max(-120,Math.round(f.db))+' dBFS':'–';$('levelbar').style.width=f?clamp((f.db+60)/60*100,0,100)+'%':'0%';}
-function frameLoop(){raf=requestAnimationFrame(frameLoop);if(!ac||mode==='idle'||frozen||ac.state!=='running'||(mode==='file'&&(audio.paused||audio.ended)))return;const slot=Math.floor(ac.currentTime*RATE);if(slot===lastSlot)return;const browsing=historyOffset>0;let added=0;if(lastSlot!==null){let gap=clamp(slot-lastSlot-1,0,MAX_HISTORY);for(let i=0;i<gap;i++){history.push(null);if(!browsing)appendBitmap(null);added++;}}lastSlot=slot;fftNode.getByteFrequencyData(fftBytes);pitchNode.getFloatTimeDomainData(pitchData);const p=detectPitch(pitchData,sampleRate,cfg.plow,cfg.phigh);let pitch=p.pitch;if(+$('fft').value>4096&&pitch&&lastPitch&&Math.abs(1200*Math.log2(pitch/lastPitch))<45)pitch=.72*pitch+.28*lastPitch;lastPitch=pitch;const frame={bins:new Uint8Array(fftBytes),sr:sampleRate,pitch,db:p.db};history.push(frame);added++;if(history.length>MAX_HISTORY)history.splice(0,history.length-MAX_HISTORY);lastFrame=frame;if(browsing){const desired=historyOffset+added;historyOffset=Math.min(desired,maxHistoryOffset());if(historyOffset!==desired){clearVibrato();rebuildBitmap();}}else appendBitmap(frame);offerAutoCal(frame);updateHistoryUI();updateMeters(frame);drawAll()}
-async function initAudio(){if(!ac){const AudioContext=window.AudioContext||window.webkitAudioContext;if(!AudioContext)throw Error('Dieser Browser unterstützt die Web Audio API nicht.');ac=new AudioContext();sampleRate=ac.sampleRate;bus=ac.createGain();fftNode=ac.createAnalyser();fftNode.minDecibels=DB_MIN;fftNode.maxDecibels=DB_MAX;fftNode.smoothingTimeConstant=0;pitchNode=ac.createAnalyser();pitchNode.fftSize=pitchWindow();pitchData=new Float32Array(pitchNode.fftSize);bus.connect(fftNode);bus.connect(pitchNode);dry=ac.createGain();wet=ac.createGain();output=ac.createGain();output.gain.value=0;bus.connect(dry);dry.connect(output);let prev=bus;for(const type of ['highpass','highpass','lowpass','lowpass']){const f=ac.createBiquadFilter();f.type=type;f.Q.value=Math.SQRT1_2;prev.connect(f);prev=f;filters.push(f)}prev.connect(wet);wet.connect(output);output.connect(ac.destination);mediaSource=ac.createMediaElementSource(audio);setFFT();readConfig();rebuildBitmap();drawAll();}await ac.resume();}
-function setFFT(){if(!fftNode)return;fftNode.fftSize=+$('fft').value;fftBytes=new Uint8Array(fftNode.frequencyBinCount);}
-function updateOutput(){if(!ac||!output)return;const t=ac.currentTime;const filtered=$('filter').checked;dry.gain.setTargetAtTime(filtered?0:1,t,.008);wet.gain.setTargetAtTime(filtered?1:0,t,.008);filters.forEach((f,i)=>f.frequency.setTargetAtTime(i<2?cfg.flow:cfg.fhigh,t,.015));const enabled=!frozen&&((mode==='mic'&&$('monitor').checked)||(mode==='file'&&!audio.paused&&!audio.ended));output.gain.setTargetAtTime(enabled?(+$('volume').value/100):0,t,.008)}
+/* Session recorder & two-track transport. Audio never leaves this document. */
+const MAX_SPECTRAL_BYTES=110*1024*1024;
+let spectralBytes=0, captureActive=false, lastTrackDraw=0, lastTransportUI=0, trackDrag=null;
+const trackCanvas=$('tracks');
 function setMicEnabled(enabled){if(stream)for(const t of stream.getAudioTracks())t.enabled=enabled;}
 function hasMic(){return !!stream&&stream.getAudioTracks().some(t=>t.readyState==='live');}
-function disconnectSource(release=false){setMicEnabled(false);if(mic){try{mic.disconnect()}catch(e){}mic=null}if(release&&stream){stream.getTracks().forEach(t=>t.stop());stream=null}if(mediaSource){try{mediaSource.disconnect()}catch(e){}}}
-function endRecord(){if(rec&&rec.state!=='inactive'){rec.stop();setButtons();}}
-function stopSource(msg='Mikrofonverbindung beendet.',release=false){generation++;endRecord();disconnectSource(release);mode='idle';audio.pause();$('monitor').checked=false;frozen=history.length>0;lastSlot=null;lastPitch=null;updateOutput();setButtons();setStatus(msg)}
-function resumeDisplay(){clearVibrato();if(historyOffset){historyOffset=0;rebuildBitmap();updateHistoryUI();}frozen=false;lastSlot=null;lastPitch=null;drawAll();}
-function pauseMic(){if(mode!=='mic'||frozen)return;if(rec?.state==='recording')rec.pause();setMicEnabled(false);frozen=true;lastSlot=null;lastPitch=null;updateOutput();setButtons();setStatus('Messung pausiert · Mikrofonsignal stummgeschaltet.');}
-async function startMic(){if(busy)return false;if(mode==='mic'&&!frozen&&hasMic())return true;busy=true;const token=++generation;setButtons();const previousMode=mode;setStatus(hasMic()?'Mikrofon wird reaktiviert …':'Mikrofon wird angefragt …');try{if(!hasMic()&&!navigator.mediaDevices?.getUserMedia)throw Error('Mikrofonzugriff nicht verfügbar. Öffne die Datei über HTTPS oder localhost.');await initAudio();if(!hasMic()){if(stream)disconnectSource(true);const s=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false,channelCount:1}});if(token!==generation){s.getTracks().forEach(t=>t.stop());return false}stream=s;for(const t of s.getAudioTracks())t.addEventListener('ended',()=>{if(stream===s&&!hasMic()){stopSource('Mikrofonverbindung beendet. Beim nächsten Start kann eine neue Freigabe erforderlich sein.',true);}});}if(token!==generation)return false;
- audio.pause();if(previousMode!=='mic'||!mic){if(mediaSource)mediaSource.disconnect();if(mic)mic.disconnect();mic=ac.createMediaStreamSource(stream);mic.connect(bus);}mode='mic';setMicEnabled(true);if(rec?.state==='paused')rec.resume();if(previousMode==='file')resetHistory();resumeDisplay();updateOutput();setStatus('Live · '+fmt(sampleRate/1000)+' kHz · Mikrofon wird lokal analysiert.','live');return true;
- }catch(e){setMicEnabled(false);if(mode==='mic')frozen=true;updateOutput();setStatus('Mikrofon: '+(e.name==='NotAllowedError'?'Zugriff verweigert. Bitte Mikrofonberechtigung im Browser prüfen.':e.message),'error');return false}finally{busy=false;setButtons()}}
-function setMedia(blob,name,recording){if(mode==='file')stopSource();if(mediaURL)URL.revokeObjectURL(mediaURL);mediaURL=URL.createObjectURL(blob);audio.src=mediaURL;audio.load();$('mediaBox').hidden=false;$('mediaName').textContent=name;$('download').hidden=!recording;if(recording){$('download').href=mediaURL;const ext=blob.type.includes('mp4')?'m4a':blob.type.includes('ogg')?'ogg':'webm';$('download').download='vocal-spectrum-'+new Date().toISOString().replace(/[:.]/g,'-')+'.'+ext;}}
-async function recordToggle(){if(rec){endRecord();return}if(busy||!window.MediaRecorder)return;if(!await startMic())return;try{chunks=[];const mime=['audio/webm;codecs=opus','audio/mp4','audio/ogg;codecs=opus'].find(x=>MediaRecorder.isTypeSupported(x));const r=new MediaRecorder(stream,mime?{mimeType:mime}:{});rec=r;r.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};r.onstop=()=>{const blob=new Blob(chunks,{type:r.mimeType||'audio/webm'});rec=null;chunks=[];if(blob.size)setMedia(blob,'Mikrofonaufnahme · Play zum Anhören',true);setButtons();};r.onerror=e=>{setStatus('Aufnahmefehler: '+(e.error?.message||'unbekannt'),'error');rec=null;setButtons()};r.start();setButtons();}catch(e){rec=null;setButtons();setStatus('Aufnahme nicht möglich: '+e.message,'error')}}
-// File playback uses the same display toggle; the microphone stream stays reserved but muted.
-audio.addEventListener('play',async()=>{if(busy){audio.pause();return}if(rec){audio.pause();setStatus('Beende zuerst die laufende Aufnahme.','error');return}try{if(mode==='mic'){disconnectSource();$('monitor').checked=false}await initAudio();if(audio.paused)return;if(mode!=='file'){mediaSource.disconnect();mediaSource.connect(bus);mode='file';resetHistory()}resumeDisplay();updateOutput();setButtons();setStatus('Wiedergabe · lokale Audioanalyse','live');}catch(e){audio.pause();setStatus('Wiedergabe: '+e.message,'error')}});
-function pauseFile(msg){if(mode==='file'){frozen=true;lastSlot=null;lastPitch=null;updateOutput();setButtons();setStatus(msg)}}
-audio.addEventListener('pause',()=>pauseFile('Wiedergabe pausiert.'));audio.addEventListener('ended',()=>pauseFile('Wiedergabe beendet.'));audio.addEventListener('seeking',()=>{if(mode==='file')resetHistory()});audio.addEventListener('error',()=>{if(audio.src)setStatus('Audiodatei konnte nicht gelesen werden. Versuche WAV, MP3 oder ein vom Browser unterstütztes Format.','error')});
-$('file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;if(rec||busy){setStatus('Beende zuerst die laufende Mikrofonaufnahme.','error');e.target.value='';return}if(mode!=='idle')stopSource();setMedia(f,f.name,false);setStatus('Audiodatei geladen. Drücke Play im Audioplayer.');e.target.value=''});
-async function toggleRun(){if(busy)return;if(mode==='file'){if(isLive())audio.pause();else try{await audio.play()}catch(e){setStatus('Wiedergabe: '+e.message,'error')}return}if(isLive())pauseMic();else await startMic();}
-$('toMic').onclick=startMic;
+function storeFrame(slot,frame){
+ if(slot<0||slot>=SESSION_LIMIT*RATE)return false;
+ const next=spectralBytes-(history[slot]?.bins?.byteLength||0)+frame.bins.byteLength;
+ if(next>MAX_SPECTRAL_BYTES)return false;
+ spectralBytes=next;history[slot]=frame;return true;
+}
+function sampleInt(v){return v<0?Math.round(clamp(v,-1,0)*32768):Math.round(clamp(v,0,1)*32767)}
+function addPCM(start,data){
+ if(!data.length)return;
+ vocalChunks.push({start,data});vocalSamples=Math.max(vocalSamples,start+data.length);voiceRevision++;cachedVoice=null;
+ // inexpensive waveform overview: one peak per 50 ms
+ for(let i=0;i<data.length;i++){const j=Math.floor((start+i)/sampleRate*20),p=Math.abs(data[i])/32768;if(p>(overviewVoice[j]||0))overviewVoice[j]=p;}
+}
+function truncateVoice(t){
+ const lim=Math.round(t*sampleRate);
+ vocalChunks=vocalChunks.filter(c=>c.start<lim).map(c=>c.start+c.data.length>lim?{start:c.start,data:c.data.slice(0,lim-c.start)}:c);
+ vocalSamples=Math.min(vocalSamples,lim);voiceRevision++;cachedVoice=null;
+ history.length=Math.min(history.length,Math.ceil(t*RATE));spectralBytes=history.reduce((s,f)=>s+(f?.bins.byteLength||0),0);
+ overviewVoice.length=Math.min(overviewVoice.length,Math.ceil(t*20));bitmapStart=null;
+}
+function clearVoice(){spectralBytes=0;resetHistory();cachedRevision=-1;}
+function captureBlock(e){
+ if(!captureActive||mode!=='mic'||frozen)return;
+ // Input is mono (mix down when a browser supplies multiple channels).
+ const ib=e.inputBuffer,n=Math.min(ib.length,Math.round(SESSION_LIMIT*sampleRate)-writeSample);
+ if(n<=0){pauseTransport('Sitzungslimit erreicht. Exportiere deine Aufnahme, bevor du weiter aufnimmst.');return;}
+ const data=new Int16Array(n),channels=Array.from({length:ib.numberOfChannels},(_,c)=>ib.getChannelData(c));
+ for(let i=0;i<n;i++){let v=0;for(let ch of channels)v+=ch[i];data[i]=sampleInt(v/channels.length)}
+ addPCM(writeSample,data);writeSample+=n;
+ if(writeSample>=Math.round(SESSION_LIMIT*sampleRate))pauseTransport('10-Minuten-Sitzungslimit erreicht. Aufnahme ist erhalten.');
+}
+async function initAudio(resume=true){
+ if(!ac){
+  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)throw Error('Dieser Browser unterstützt kein Web Audio.');
+  ac=new AC();sampleRate=ac.sampleRate;
+  bus=ac.createGain();fftNode=ac.createAnalyser();fftNode.minDecibels=DB_MIN;fftNode.maxDecibels=DB_MAX;fftNode.smoothingTimeConstant=0;
+  pitchNode=ac.createAnalyser();pitchNode.fftSize=pitchWindow();pitchData=new Float32Array(pitchNode.fftSize);
+  bus.connect(fftNode);bus.connect(pitchNode);
+  // No live monitoring: microphone and analysis are connected only to a silent sink.
+  captureMute=ac.createGain();captureMute.gain.value=0;fftNode.connect(captureMute);pitchNode.connect(captureMute);captureMute.connect(ac.destination);
+  if(!ac.createScriptProcessor)throw Error('Dieser Browser kann keine lokale PCM-Aufnahme starten.');
+  captureNode=ac.createScriptProcessor(2048,1,1);captureNode.onaudioprocess=captureBlock;captureNode.connect(captureMute);
+  // Own voice playback: dry/wet parallel signal chain (bandpass affects playback only).
+  dry=ac.createGain();wet=ac.createGain();output=ac.createGain();let prev=wet;
+  for(const type of ['highpass','highpass','lowpass','lowpass']){const f=ac.createBiquadFilter();f.type=type;f.Q.value=Math.SQRT1_2;prev.connect(f);prev=f;filters.push(f)}
+  dry.connect(output);prev.connect(output);output.connect(ac.destination);
+  backingMix=ac.createGain();backingMix.connect(ac.destination);
+  setFFT();readConfig();rebuildBitmap();drawAll();
+ }
+ if(resume&&ac.state!=='running')await ac.resume();
+}
+function setFFT(){if(!fftNode)return;fftNode.fftSize=+$('fft').value;fftBytes=new Uint8Array(fftNode.frequencyBinCount);}
+function updateOutput(){
+ if(!ac||!output)return;const t=ac.currentTime,filtered=$('filter').checked;
+ dry.gain.setTargetAtTime(filtered?0:1,t,.008);wet.gain.setTargetAtTime(filtered?1:0,t,.008);
+ filters.forEach((f,i)=>f.frequency.setTargetAtTime(i<2?cfg.flow:cfg.fhigh,t,.015));
+ const both=mode==='play'&&backingSource&&voiceSource&&$('backingOn').checked;
+ output.gain.setTargetAtTime(both ? .68 : 1,t,.008);
+ backingMix.gain.setTargetAtTime($('backingOn').checked?(both ? .68 : .9):0,t,.008);
+}
+function stopNodes(){
+ for(const n of playNodes){try{n.stop()}catch{}try{n.disconnect()}catch{}}
+ playNodes=[];voiceSource=null;backingSource=null;
+}
+function sourceAt(buffer,position,destination){
+ if(!buffer||position<0||position>=buffer.duration-.002)return null;
+ const n=ac.createBufferSource();n.buffer=buffer;if(Array.isArray(destination))destination.forEach(d=>n.connect(d));else n.connect(destination);n.start(clockTime,position);playNodes.push(n);return n;
+}
+function voiceBuffer(){
+ if(!vocalSamples)return null;if(cachedVoice&&cachedRevision===voiceRevision)return cachedVoice;
+ const b=ac.createBuffer(1,vocalSamples,sampleRate),dest=b.getChannelData(0);
+ for(const ch of vocalChunks){const n=Math.min(ch.data.length,dest.length-ch.start);for(let i=0;i<n;i++)dest[ch.start+i]=ch.data[i]/32768;}
+ cachedVoice=b;cachedRevision=voiceRevision;return b;
+}
+function nowPosition(){
+ if(!ac||frozen)return cursor;
+ return Math.min(mode==='mic'?SESSION_LIMIT:timelineEnd(),clockPosition+Math.max(0,ac.currentTime-clockTime));
+}
+function pauseTransport(message='Bild angehalten · Mikrofon ausgeschaltet.'){
+ const wasMode=mode;
+ if(wasMode==='mic'){captureActive=false;setMicEnabled(false);cursor=Math.max(clockPosition,voiceSeconds());}
+ else if(wasMode==='play')cursor=nowPosition();
+ frozen=true;mode='idle';stopNodes();setMicEnabled(false);lastSlot=null;lastPitch=null;
+ if(wasMode!=='idle')setStatus(message);
+ syncBitmap();updateHistoryUI();updateMeters(currentFrame());drawAll();setButtons();return wasMode;
+}
+async function startRecording(){
+ if(busy||mode==='mic')return;
+ if(mode==='play')pauseTransport();
+ if(selection)cancelSelection();
+ // Normal sessions append. With an accompaniment/reference, recording follows the selected song location.
+ let start=(backing||reference)?cursor:voiceSeconds();
+ if(start>=SESSION_LIMIT){setStatus('Sitzung ist voll. Exportiere und lösche die Aufnahme zuerst.','error');return}
+ if(start<voiceSeconds()-.025&&!confirm('Ab dieser Position neu aufnehmen? Deine eigene Aufnahme ab hier wird ersetzt. Die Begleitung bleibt unverändert.'))return;
+ busy=true;const ticket=++generation;setButtons();setStatus(hasMic()?'Mikrofon wird reaktiviert …':'Mikrofonfreigabe wird angefragt …');
+ try{
+  if(!navigator.mediaDevices?.getUserMedia&&!hasMic())throw Error('Mikrofonzugriff nicht verfügbar. Öffne die Seite über HTTPS oder localhost.');
+  await initAudio();
+  if(!hasMic()){
+   if(stream){stream.getTracks().forEach(t=>t.stop());stream=null;}if(mic){try{mic.disconnect()}catch{}mic=null}
+   const newStream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false,channelCount:1}});
+   if(ticket!==generation){newStream.getTracks().forEach(t=>t.stop());return}
+   stream=newStream;
+   for(const t of stream.getAudioTracks())t.addEventListener('ended',()=>{if(stream===newStream&&!hasMic()){pauseTransport('Mikrofonverbindung beendet. Beim nächsten Start kann eine neue Freigabe erforderlich sein.');try{mic?.disconnect()}catch{}mic=null;}});
+  }
+  if(ticket!==generation)return;
+  if(!mic){mic=ac.createMediaStreamSource(stream);mic.connect(bus);mic.connect(captureNode)}
+  if(ac.state!=='running')await ac.resume();
+  if(start<voiceSeconds())truncateVoice(start);
+  writeSample=Math.round(start*sampleRate);vocalSamples=Math.max(vocalSamples,writeSample);cursor=start;clockPosition=start;clockTime=ac.currentTime;
+  mode='mic';frozen=false;lastSlot=null;lastPitch=null;lastFrame=null;captureActive=true;clearVibrato();setMicEnabled(true);
+  if(backing)backingSource=sourceAt(backing.buffer,start,backingMix);
+  updateOutput();rebuildBitmap();setStatus('Aufnahme läuft · '+fmt(sampleRate/1000)+' kHz'+(backing?' · Begleitung aktiv':''),'live');
+ }catch(e){captureActive=false;setMicEnabled(false);stopNodes();mode='idle';frozen=true;setStatus('Mikrofon: '+(e.name==='NotAllowedError'?'Freigabe verweigert.':e.message),'error');}
+ finally{busy=false;setButtons();drawAll();}
+}
+async function toggleRecording(){if(mode==='mic'&&!frozen){pauseTransport('Aufnahme pausiert · Mikrofon stummgeschaltet.');return;}await startRecording();}
+async function startPlayback(){
+ if(busy)return;if(mode==='mic')pauseTransport();if(mode==='play')return;
+ if(selection)cancelSelection();
+ const duration=timelineEnd();if(duration<=0)return;
+ // From the very end, replay the visible passage. Otherwise start exactly at the cursor.
+ if(cursor>=duration-.03)cursor=Math.max(0,viewStart());
+ busy=true;setButtons();
+ try{await initAudio();setMicEnabled(false);stopNodes();clearVibrato();const own=voiceBuffer();clockPosition=cursor;clockTime=ac.currentTime+.025;mode='play';frozen=false;
+  voiceSource=sourceAt(own,cursor,[dry,wet]);if(backing)backingSource=sourceAt(backing.buffer,cursor,backingMix);
+  updateOutput();setStatus('Wiedergabe ab '+timeText(cursor,true)+' · Mikrofon ausgeschaltet.','live');
+ }catch(e){mode='idle';frozen=true;stopNodes();setStatus('Wiedergabe: '+e.message,'error');}
+ finally{busy=false;setButtons();drawAll();}
+}
+async function togglePlayback(){if(mode==='play'&&!frozen){pauseTransport('Wiedergabe pausiert.');return;}await startPlayback()}
+function seekTo(t){
+ if(mode!=='idle')pauseTransport(mode==='mic'?'Aufnahme pausiert · Position wählen.':'Wiedergabe pausiert · Position wählen.');
+ cursor=clamp(Number(t)||0,0,timelineEnd());clearVibrato();rebuildBitmap();updateHistoryUI();updateMeters(currentFrame());drawAll();setButtons();
+}
+function seekFast(t){cursor=clamp(Number(t)||0,0,timelineEnd());clearVibrato();if(!historyRedraw)historyRedraw=requestAnimationFrame(()=>{historyRedraw=0;rebuildBitmap();updateHistoryUI();updateMeters(currentFrame());drawAll();setButtons()})}
+function beginScrub(){wasPlaying=mode==='play';if(mode!=='idle')pauseTransport(mode==='mic'?'Aufnahme zum Navigieren pausiert.':'Wiedergabe zur Navigation pausiert.');}
+function finishScrub(){if(wasPlaying){wasPlaying=false;if(cursor<timelineEnd()-.03)startPlayback();}}
+function frameLoop(){
+ raf=requestAnimationFrame(frameLoop);
+ if(!ac||frozen||mode==='idle'||ac.state!=='running')return;
+ const t=nowPosition();cursor=t;
+ if(mode==='mic'){
+   if(t>=SESSION_LIMIT||(!hasMic())){pauseTransport(t>=SESSION_LIMIT?'10-Minuten-Sitzungslimit erreicht.':'Mikrofon nicht mehr verfügbar.');return;}
+   // Place each analysis window near its centre rather than a full FFT window late.
+   const slot=Math.max(Math.round(clockPosition*RATE),Math.floor((t-fftNode.fftSize/(2*sampleRate))*RATE));
+   if(slot!==lastSlot){
+     const priorSlot=lastSlot;lastSlot=slot;fftNode.getByteFrequencyData(fftBytes);pitchNode.getFloatTimeDomainData(pitchData);
+     const p=detectPitch(pitchData,sampleRate,cfg.plow,cfg.phigh);
+     let pitch=p.pitch;if(+$('fft').value>4096&&pitch&&lastPitch&&Math.abs(1200*Math.log2(pitch/lastPitch))<45)pitch=.72*pitch+.28*lastPitch;lastPitch=pitch;
+     const step=sampleRate/fftNode.fftSize,count=Math.min(fftBytes.length,Math.ceil(10000/step)+2);
+     const frame={bins:fftBytes.slice(0,count),step,sr:sampleRate,pitch,db:p.db};
+     if(!storeFrame(slot,frame)){pauseTransport('Speichergrenze für hochaufgelöste Spektren erreicht. Exportiere deine Aufnahme.');return;}
+     if(priorSlot!==null&&slot-priorSlot>1&&slot-priorSlot<=4){for(let j=priorSlot+1;j<slot;j++){if(storeFrame(j,history[priorSlot]||frame))paintColumn(j)}}
+     lastFrame=frame;syncBitmap(slot);offerAutoCal(frame);updateMeters(frame);
+   }else syncBitmap();
+ }else{
+   syncBitmap();updateMeters(currentFrame());
+   if(t>=timelineEnd()-.003){pauseTransport('Wiedergabe beendet.');cursor=timelineEnd();drawAll();return;}
+ }
+ if(performance.now()-lastTransportUI>90){lastTransportUI=performance.now();updateHistoryUI();setButtons();}
+ drawAll();
+}
+
+/* Import and offline analysis */
+async function decodeFile(file){
+ if(!file)throw Error('Keine Datei ausgewählt.');
+ if(file.size>100*1024*1024)throw Error('Bitte eine Datei unter 100 MB auswählen.');
+ await initAudio(false);const b=await ac.decodeAudioData(await file.arrayBuffer());
+ if(!b.length||!b.duration)throw Error('Leere Audiodatei.');
+ if(b.duration>SESSION_LIMIT+.01)throw Error('Maximal 10 Minuten je Sitzung/Datei.');
+ return b;
+}
+function mixMono(buffer){
+ const mono=new Float32Array(buffer.length);
+ for(let c=0;c<buffer.numberOfChannels;c++){const d=buffer.getChannelData(c),factor=1/buffer.numberOfChannels;for(let i=0;i<mono.length;i++)mono[i]+=d[i]*factor}
+ return mono;
+}
+function waveformPeaks(buffer,n=1200){
+ const res=new Float32Array(n),len=buffer.length;
+ for(let c=0;c<buffer.numberOfChannels;c++){const d=buffer.getChannelData(c);for(let i=0;i<len;i+=2){const k=Math.min(n-1,Math.floor(i*n/len));res[k]=Math.max(res[k],Math.abs(d[i]));}}
+ return res;
+}
+function fftPlan(n){
+ const bit=new Uint32Array(n),cos=new Float64Array(n/2),sin=new Float64Array(n/2),win=new Float32Array(n),re=new Float64Array(n),im=new Float64Array(n);
+ for(let i=1,j=0;i<n;i++){let k=n>>1;for(;j&k;k>>=1)j^=k;j^=k;bit[i]=j;}
+ for(let i=0;i<n/2;i++){let a=-2*Math.PI*i/n;cos[i]=Math.cos(a);sin[i]=Math.sin(a)}
+ for(let i=0;i<n;i++)win[i]=.42-.5*Math.cos(2*Math.PI*i/n)+.08*Math.cos(4*Math.PI*i/n);
+ return {n,bit,cos,sin,win,re,im};
+}
+function fftBins(plan,mono,center,sr){
+ const {n,bit,cos,sin,win,re,im}=plan,start=Math.round(center)-Math.floor(n/2);im.fill(0);
+ for(let i=0;i<n;i++){const index=start+i;re[bit[i]]=(index>=0&&index<mono.length?mono[index]:0)*win[i];}
+ for(let len=2;len<=n;len*=2){const half=len/2,stride=n/len;for(let j=0;j<n;j+=len)for(let k=0;k<half;k++){const a=j+k,b=a+half,c=k*stride,rr=re[b]*cos[c]-im[b]*sin[c],ii=re[b]*sin[c]+im[b]*cos[c];re[b]=re[a]-rr;im[b]=im[a]-ii;re[a]+=rr;im[a]+=ii;}}
+ const step=sr/n,count=Math.min(n/2,Math.ceil(10000/step)+2),out=new Uint8Array(count);
+ for(let i=0;i<count;i++){const mag=Math.hypot(re[i],im[i])/n,db=20*Math.log10(Math.max(1e-10,mag));out[i]=Math.round(clamp((db-DB_MIN)/(DB_MAX-DB_MIN),0,1)*255)}
+ return out;
+}
+const nextTask=()=>new Promise(resolve=>setTimeout(resolve,0));
+function windowAt(source,center,target){let start=Math.round(center)-Math.floor(target.length/2);for(let i=0;i<target.length;i++){let j=start+i;target[i]=j>=0&&j<source.length?source[j]:0}return target}
+async function analyzeVoice(mono,sr,token){
+ const count=Math.ceil(mono.length/sr*RATE);let n=+$('fft').value,limited=false;
+ while(n>2048&&(Math.ceil(10000*n/sr)+2)*count>MAX_SPECTRAL_BYTES*.91){n/=2;limited=true}
+ if(limited){$('fft').value=String(n);markCustom();readConfig();setFFT();updatePitchWindow();}
+ const plan=fftPlan(n),pdata=new Float32Array(cfg.plow<40?8192:4096),step=sr/n;let j=0;
+ while(j<count&&token===importToken){
+  const until=performance.now()+12;
+  do{const t=j/RATE,center=t*sr,p=detectPitch(windowAt(mono,center,pdata),sr,cfg.plow,cfg.phigh);if(!storeFrame(j,{bins:fftBins(plan,mono,center,sr),step,sr,pitch:p.pitch,db:p.db}))throw Error('Spektralspeicher voll.');j++;}while(j<count&&performance.now()<until)
+  $('importStatus').textContent='Spektrogramm wird berechnet · '+Math.round(j/count*100)+' %';await nextTask();
+ }
+ return limited;
+}
+async function importVoice(file){
+ if(busy)return;if(!file)return;
+ if(voiceSeconds()>0&&!confirm('Die aktuelle eigene Aufnahme durch diese Datei ersetzen?'))return;
+ if(mode!=='idle')pauseTransport();busy=true;setButtons();const token=++importToken;
+ $('importStatus').hidden=false;$('importStatus').textContent='Audiodatei wird geladen …';
+ try{
+  const b=await decodeFile(file);if(token!==importToken)return;const mono=mixMono(b);
+  clearVoice();const block=32768;
+  for(let i=0;i<mono.length;i+=block){const len=Math.min(block,mono.length-i),chunk=new Int16Array(len);for(let j=0;j<len;j++)chunk[j]=sampleInt(mono[i+j]);addPCM(i,chunk)}
+  const reduced=await analyzeVoice(mono,b.sampleRate,token);if(token!==importToken)return;
+  cursor=0;$('importStatus').textContent=file.name+' · '+timeText(voiceSeconds())+(reduced?' · FFT für lange Datei speicherschonend reduziert':'');
+  setStatus('Audiodatei bereit. Play zum Anhören, wischen für den Zeitverlauf.');
+ }catch(e){setStatus('Import: '+e.message,'error');$('importStatus').textContent='Import nicht vollständig: '+e.message}
+ finally{busy=false;rebuildBitmap();updateHistoryUI();drawAll();setButtons();}
+}
+async function loadBacking(file){
+ if(!file||busy)return;if(mode!=='idle')pauseTransport();$('songProgress').hidden=true;busy=true;setButtons();$('karaokeMessage').textContent='Begleitung wird geladen …';
+ try{const b=await decodeFile(file);backing={name:file.name,buffer:b,duration:b.duration,peaks:waveformPeaks(b)};cursor=0;setStatus('Begleitspur bereit. Aufnahme startet an der gewählten Songposition.');$('karaokeMessage').textContent='Für getrennte Gesangsaufnahmen möglichst Kopfhörer verwenden.';if(voiceSeconds()>0)$('karaokeMessage').textContent+=' Bestehende eigene Aufnahme bleibt an ihrer bisherigen Zeitposition.';}
+ catch(e){$('karaokeMessage').textContent='Begleitung: '+e.message;setStatus('Begleitung konnte nicht geladen werden.','error');}
+ finally{busy=false;updateKaraoke();rebuildBitmap();drawAll();setButtons()}
+}
+async function analyzeReference(buffer,token,onProgress=null){
+ // Downsample once for YIN; analyse actual F0 at 50 Hz, no MIDI rounding or note quantisation.
+ const mono=mixMono(buffer),factor=Math.max(1,Math.floor(buffer.sampleRate/10500)),sr=buffer.sampleRate/factor,down=new Float32Array(Math.floor(mono.length/factor));
+ for(let i=0;i<down.length;i++){let sum=0;for(let j=0;j<factor;j++)sum+=mono[i*factor+j];down[i]=sum/factor}
+ const count=Math.ceil(buffer.duration*RATE),result=new Float32Array(count),win=new Float32Array(Math.max(512,Math.round(sr*.078)));
+ let i=0;
+ while(i<count&&token===referenceToken){
+  const until=performance.now()+12;
+  do{const p=detectPitch(windowAt(down,i/RATE*sr,win),sr,50,1600);result[i]=p.pitch&&p.confidence>=.76?p.pitch:0;i++;}while(i<count&&performance.now()<until)
+  if(onProgress)onProgress(i/count);else $('karaokeMessage').textContent='Referenz-Grundton wird analysiert · '+Math.round(i/count*100)+' %';await nextTask();
+ }
+ return result;
+}
+async function loadReference(file){
+ if(!file||busy)return;if(mode!=='idle')pauseTransport();$('songProgress').hidden=true;busy=true;setButtons();const token=++referenceToken;$('karaokeMessage').textContent='Gesangsreferenz wird geladen …';
+ try{
+  const b=await decodeFile(file),pitch=await analyzeReference(b,token);if(token!==referenceToken)return;
+  reference={name:file.name,duration:b.duration,pitch};
+  $('referenceOn').checked=true;$('referenceOffset').value=0;
+  const voiced=pitch.reduce((n,f)=>n+(f>0?1:0),0);
+  $('karaokeMessage').textContent=voiced?'Grundtonkurve bereit · Schwebungen und Glides bleiben soweit erkannt erhalten.':'Keine zuverlässige einstimmige Grundtonfolge erkannt.';
+ }catch(e){setStatus('Gesangsreferenz konnte nicht geladen werden.','error');$('karaokeMessage').textContent='Referenz: '+e.message;}
+ finally{busy=false;updateKaraoke();rebuildBitmap();drawAll();setButtons()}
+}
+
+/* Song demixing — client-side only. Package version and MDX output order verified against v0.3.1. */
+const SEPARATION_LIB='https://cdn.jsdelivr.net/npm/web-audio-separation@0.3.1/dist/index.js';
+const ORT_WASM='https://unpkg.com/onnxruntime-web@1.29.0/dist/';
+function songProgress(label,value){
+ $('songProgress').hidden=false;
+ const p=$('songProgressBar');
+ if(Number.isFinite(value))p.value=clamp(value,0,100);else p.removeAttribute('value');
+ $('songProgressLabel').textContent=label;
+}
+function separationProgress(p){
+ if(!p)return;
+ const f=Number.isFinite(p.fraction)?clamp(p.fraction,0,1):null;
+ if(p.stage==='loading-model')songProgress('Trennmodell wird geladen …',f===null?null:4+16*f);
+ if(p.stage==='demixing')songProgress('Gesang wird vom Instrumental getrennt'+(f===null?' …':' · '+Math.round(f*100)+' %'),f===null?null:20+64*f);
+ if(p.stage==='writing-output')songProgress('Beide Audiospuren werden vorbereitet …',f===null?null:84+7*f);
+}
+function getAudioDuration(url){
+ return new Promise((resolve,reject)=>{
+  const audio=new Audio();audio.preload='metadata';
+  const finish=(error,duration)=>{clearTimeout(timer);audio.onloadedmetadata=null;audio.onerror=null;audio.removeAttribute('src');audio.load();error?reject(error):resolve(duration);};
+  const timer=setTimeout(()=>finish(Error('Audiodauer konnte nicht gelesen werden.')),25000);
+  audio.onloadedmetadata=()=>{const d=audio.duration;finish(!Number.isFinite(d)||d<=0?Error('Ungültige Audio-Datei.'):null,d)};
+  audio.onerror=()=>finish(Error('MP3 oder WAV konnte nicht geöffnet werden.'));
+  audio.src=url;
+ });
+}
+async function initializeSeparator(){
+ songProgress('Bibliotheken werden geladen …',null);
+ // ORT and the separation module share precisely one pinned runtime.
+ const ort=await import('onnxruntime-web');
+ ort.env.wasm.wasmPaths=ORT_WASM;
+ if(!window.crossOriginIsolated)ort.env.wasm.numThreads=1;
+ const {createSeparator}=await import(SEPARATION_LIB);
+ const ios=/iPad|iPhone|iPod/.test(navigator.userAgent||'')||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+ const gpu=!ios&&!!navigator.gpu;
+ async function setup(providers){
+  const sep=createSeparator('Kim_Vocal_2',{
+   common:{logLevel:'warn',outputFormat:'wav',onProgress:separationProgress},
+   mdx:{segmentSize:256,overlap:.25,batchSize:1,hopLength:1024,executionProviders:providers}
+  });
+  songProgress('Trennmodell wird geladen · ca. 67 MB …',null);
+  await sep.loadModel();return sep;
+ }
+ try{return await setup(gpu?['webgpu','wasm']:['wasm']);}
+ catch(error){if(!gpu)throw error;songProgress('GPU nicht verfügbar · CPU wird versucht …',null);return await setup(['wasm']);}
+}
+async function decodeStemURL(url){
+ if(typeof url!=='string'||!url.startsWith('blob:'))throw Error('Unerwartetes Ausgabeformat der Trennbibliothek.');
+ const response=await fetch(url);
+ if(!response.ok)throw Error('Lokale Tonspur konnte nicht gelesen werden.');
+ const buffer=await ac.decodeAudioData(await response.arrayBuffer());
+ if(!buffer.length||!Number.isFinite(buffer.duration)||buffer.duration>SESSION_LIMIT+.1)throw Error('Ungültige Dauer der erzeugten Tonspur.');
+ return buffer;
+}
+function songStemName(filename,suffix){return filename.replace(/\.[^.]+$/,'')+' · '+suffix;}
+async function loadSong(file,adapter=initializeSeparator,durationReader=getAudioDuration,stemDecoder=decodeStemURL){
+ if(!file||busy)return;
+ if(file.size>100*1024*1024){$('karaokeMessage').textContent='Bitte eine MP3- oder WAV-Datei unter 100 MB auswählen.';return;}
+ if(!confirm('Song auf diesem Gerät trennen? Verwende nur eine Datei, die du für diesen Zweck verwenden darfst. Beim ersten Mal werden das Modell (ca. 67 MB) und Programmbibliotheken geladen. Lass den Tab während der Berechnung geöffnet.'))return;
+ if((backing||reference)&&!confirm('Die geladene Begleitung und Referenz werden nach erfolgreicher Trennung ersetzt. Deine eigene Aufnahme bleibt unverändert. Fortfahren?'))return;
+ if(mode!=='idle')pauseTransport();
+ if(selection)cancelSelection();
+ busy=true;setButtons();const token=++referenceToken;let inputURL=null,urls=[],separator=null;
+ $('karaoke').open=true;$('karaokeMessage').textContent='Lokale Trennung läuft. Die Berechnung kann länger dauern; bitte diese Seite geöffnet lassen.';
+ setStatus('Karaoke wird vorbereitet · Mikrofon ausgeschaltet.');
+ try{
+  songProgress('Datei wird geprüft …',null);
+  inputURL=URL.createObjectURL(file);
+  const dur=await durationReader(inputURL),mobile=/Android|iPhone|iPod|iPad/.test(navigator.userAgent||'')||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  const maxDuration=mobile?300:SESSION_LIMIT;
+  if(dur>maxDuration+.05)throw Error('Automatische Trennung: maximal '+Math.floor(maxDuration/60)+' Minuten pro Song. Längere getrennte Spuren kannst du weiterhin manuell importieren.');
+  await initAudio(false);
+  await nextTask();
+  separator=await adapter();
+  songProgress('Song wird lokal getrennt …',20);await nextTask();
+  urls=await separator.separate(inputURL);
+  // MDX v0.3.1 writes secondary (instrumental) first, primary (vocals) second.
+  if(!Array.isArray(urls)||urls.length!==2||urls.some(u=>typeof u!=='string'||!u.startsWith('blob:')))throw Error('Die Trennung hat keine zwei lokalen Audiospuren geliefert.');
+  separator=null;
+  songProgress('Instrumentalspur wird geöffnet …',91);
+  const instrumental=await stemDecoder(urls[0]);
+  URL.revokeObjectURL(urls[0]);urls[0]=null;
+  songProgress('Gesangsspur wird geöffnet …',93);
+  const vocals=await stemDecoder(urls[1]);URL.revokeObjectURL(urls[1]);urls[1]=null;
+  if(Math.abs(instrumental.duration-vocals.duration)>.15||Math.abs(instrumental.duration-dur)>.5)throw Error('Die separierten Spuren passen zeitlich nicht zur Originaldatei.');
+  const pitch=await analyzeReference(vocals,token,p=>songProgress('Referenzmelodie wird analysiert · '+Math.round(p*100)+' %',93+7*p));
+  if(token!==referenceToken)throw Error('Die Analyse wurde unterbrochen.');
+  const newBacking={name:songStemName(file.name,'Instrumental'),buffer:instrumental,duration:instrumental.duration,peaks:waveformPeaks(instrumental)};
+  const newReference={name:songStemName(file.name,'F₀-Referenz'),duration:vocals.duration,pitch};
+  // Commit only after both stems and melody have been prepared successfully.
+  backing=newBacking;reference=newReference;cursor=0;
+  $('referenceOn').checked=true;$('backingOn').checked=true;$('referenceOffset').value=0;
+  songProgress('Fertig · Instrumentalspur und Melodie bereit',100);
+  const voiced=pitch.some(f=>f>0);
+  $('karaokeMessage').textContent=voiced?'Play zum Anhören, Aufnahme zum Mitsingen. Die hellblaue Linie zeigt den erkannten Grundton der Gesangsspur.':'Instrumentalspur bereit; in der Gesangsspur wurde keine zuverlässige Grundtonfolge erkannt.';
+  if(voiceSeconds()>0)$('karaokeMessage').textContent+=' Bestehende eigene Aufnahme bleibt an ihrer bisherigen Zeitposition.';
+  setStatus('Karaoke bereit · Play oder Aufnahme wählen.');
+ }catch(e){
+  console.warn('Lokale Gesangstrennung:',e);
+  $('songProgress').hidden=true;
+  const message=e instanceof Error?e.message:String(e);
+  $('karaokeMessage').textContent='Trennung nicht abgeschlossen: '+message.slice(0,200)+'. Bei Speicher- oder Browserproblemen eine kürzere Datei versuchen oder beide Spuren separat öffnen.';
+  setStatus('Karaoke konnte nicht erstellt werden.','error');
+ }finally{
+  separator=null;
+  if(inputURL)URL.revokeObjectURL(inputURL);
+  if(Array.isArray(urls))for(const u of urls)if(typeof u==='string'&&u.startsWith('blob:'))URL.revokeObjectURL(u);
+  busy=false;updateKaraoke();rebuildBitmap();drawAll();setButtons();
+ }
+}
+function backingWav(buffer){
+ const n=buffer.length,ch=buffer.numberOfChannels,sr=buffer.sampleRate,bytes=44+n*ch*2,raw=new ArrayBuffer(bytes),v=new DataView(raw);
+ function str(i,s){for(let j=0;j<s.length;j++)v.setUint8(i+j,s.charCodeAt(j));}
+ str(0,'RIFF');v.setUint32(4,bytes-8,true);str(8,'WAVE');str(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,ch,true);v.setUint32(24,sr,true);v.setUint32(28,sr*ch*2,true);v.setUint16(32,ch*2,true);v.setUint16(34,16,true);str(36,'data');v.setUint32(40,bytes-44,true);
+ const channels=Array.from({length:ch},(_,i)=>buffer.getChannelData(i));
+ let offset=44;for(let i=0;i<n;i++)for(let c=0;c<ch;c++){v.setInt16(offset,sampleInt(channels[c][i]),true);offset+=2;}
+ return new Blob([raw],{type:'audio/wav'});
+}
+function downloadBacking(){
+ if(busy||!backing)return;
+ try{
+  const blob=backingWav(backing.buffer),url=URL.createObjectURL(blob),a=document.createElement('a');
+  a.href=url;a.download=backing.name.replace(/\.[^.]+$/,'')+'.wav';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),45000);setStatus('Download der Begleitung angefordert.');
+ }catch(e){setStatus('Begleitung konnte nicht exportiert werden.','error');}
+}
+/* Companion overview: whole song, two horizontal lanes and a shared cursor. */
+function updateKaraoke(){
+ $('songExport').hidden=!backing;$('backingMeta').hidden=!backing;$('backingName').textContent=backing?.name||'';
+ $('referenceMeta').hidden=!reference;$('referenceName').textContent=reference?.name||'';
+ $('referenceOptions').hidden=!reference;$('referenceLegend').hidden=!reference||!$('referenceOn').checked;
+ $('trackTimeline').hidden=!backing&&!reference;
+ $('karaokeSummary').textContent=backing||reference?[backing?'Begleitung':'',reference?'F₀':''].filter(Boolean).join(' · '):'';
+ if(backing||reference)$('karaoke').open=true;
+ cursor=clamp(cursor,0,timelineEnd());
+ updateHistoryUI();drawTracks();
+}
+function drawTracks(){
+ if(!trackCanvas.clientWidth||$('trackTimeline').hidden)return;
+ const {ctx:c,w,h}=sizeCanvas(trackCanvas),x=3,pw=w-6,half=h/2,duration=Math.max(.1,timelineEnd());
+ c.fillStyle='#101217';c.fillRect(0,0,w,h);
+ c.fillStyle='#24282f';c.fillRect(x,1,pw,half-2);c.fillRect(x,half+1,pw,half-2);
+ const lane=(peaks,len,y,color,label)=>{
+  c.fillStyle=color;let mid=y+half/2+3,amp=half*.36;
+  if(peaks?.length&&len){for(let xx=0;xx<pw*len/duration;xx++){let a=clamp(Math.floor(xx/pw*duration/len*peaks.length),0,peaks.length-1),b=clamp(Math.ceil((xx+1)/pw*duration/len*peaks.length),a+1,peaks.length),v=0;for(let j=a;j<b;j++)v=Math.max(v,peaks[j]||0);let r=Math.max(.3,v*amp);c.fillRect(x+xx,mid-r,1,2*r)}}
+  c.fillStyle='#f0f1f3';c.font='11px system-ui';c.textAlign='left';c.textBaseline='top';c.fillText(label,x+5,y+4);
+ };
+ lane(backing?.peaks,backing?.duration,0,'#86a3bd',backing?'Begleitspur':'Begleitspur – nicht geladen');
+ lane(overviewVoice,voiceSeconds(),half,'#bd8b92','Eigener Gesang');
+ c.strokeStyle='#e7e8ed';const px=x+clamp(cursor/duration,0,1)*pw;c.beginPath();c.moveTo(px,1);c.lineTo(px,h-1);c.stroke();
+ if(selection){c.fillStyle='#ffffff22';c.fillRect(x+selection.a/duration*pw,0,(selection.b-selection.a)/duration*pw,h)}
+}
+function updateTrackUI(){
+ const d=timelineEnd();$('trackPosition').textContent=timeText(cursor,true);$('trackDuration').textContent=timeText(d);
+ $('trackSeek').max=d;$('trackSeek').value=clamp(cursor,0,d);
+ if(performance.now()-lastTrackDraw>=80||frozen){lastTrackDraw=performance.now();drawTracks();}
+}
+
+/* Selection export: independent of browsing, always anchored to absolute seconds. */
+function updateSelectionUI(){
+ const overlay=$('exportOverlay'),controls=$('exportControls');overlay.hidden=!selection;controls.hidden=!selection;
+ if(!selection||!geom)return;
+ const {x,y,pw,ph}=geom,st=viewStart(),toX=t=>x+(t-st)/cfg.seconds*pw;
+ const a=toX(selection.a),b=toX(selection.b),clip=v=>clamp(v,x,x+pw);
+ $('shadeBefore').style.cssText='left:'+x+'px;top:'+y+'px;width:'+Math.max(0,clip(a)-x)+'px;height:'+ph+'px';
+ $('shadeAfter').style.cssText='left:'+clip(b)+'px;top:'+y+'px;width:'+Math.max(0,x+pw-clip(b))+'px;height:'+ph+'px';
+ for(const [id,p] of [['selStart',a],['selEnd',b]]){const el=$(id);el.hidden=p<x-1||p>x+pw+1;el.style.cssText='left:'+p+'px;top:'+y+'px;height:'+ph+'px'}
+ $('exportRange').textContent=timeText(selection.a,true)+' – '+timeText(selection.b,true)+' · '+fmt(selection.b-selection.a)+' s';
+}
+function beginSelection(){
+ if(!voiceSeconds())return;if(mode!=='idle')pauseTransport();
+ if(selection){cancelSelection();return;}setView('spec');
+ let st=Math.max(0,viewStart()),end=Math.min(voiceSeconds(),viewStart()+cfg.seconds);
+ if(st>=end-.05){seekTo(voiceSeconds());st=Math.max(0,viewStart());end=Math.min(voiceSeconds(),viewStart()+cfg.seconds)}
+ selection={a:clamp(st,0,voiceSeconds()),b:end};
+ if(selection.b-selection.a<.05)selection.a=Math.max(0,selection.b-.05);
+ $('export').setAttribute('aria-pressed','true');drawAll();drawTracks();
+}
+function cancelSelection(){selection=null;exportDragging=null;$('export').setAttribute('aria-pressed','false');updateSelectionUI();drawSpec();drawTracks();}
+function audioWav(a,b){
+ const start=clamp(Math.round(a*sampleRate),0,vocalSamples),end=clamp(Math.round(b*sampleRate),start,vocalSamples),n=end-start;
+ const buf=new ArrayBuffer(44+n*2),view=new DataView(buf),text=(p,t)=>{for(let i=0;i<t.length;i++)view.setUint8(p+i,t.charCodeAt(i))};
+ text(0,'RIFF');view.setUint32(4,36+n*2,true);text(8,'WAVE');text(12,'fmt ');view.setUint32(16,16,true);view.setUint16(20,1,true);view.setUint16(22,1,true);view.setUint32(24,sampleRate,true);view.setUint32(28,sampleRate*2,true);view.setUint16(32,2,true);view.setUint16(34,16,true);text(36,'data');view.setUint32(40,n*2,true);
+ const dst=new Int16Array(buf,44,n);
+ for(const c of vocalChunks){const l=Math.max(start,c.start),r=Math.min(end,c.start+c.data.length);if(r>l)dst.set(c.data.subarray(l-c.start,r-c.start),l-start)}
+ return new Blob([buf],{type:'audio/wav'});
+}
+function downloadSelection(){
+ if(!selection)return;try{
+ const blob=audioWav(selection.a,selection.b);if(blob.size<=44)throw Error('Kein Audiobereich gewählt.');
+ const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='vocal-spectrum-'+timeText(selection.a,true).replace(/[:,]/g,'-')+'_'+timeText(selection.b,true).replace(/[:,]/g,'-')+'.wav';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),45000);
+ cancelSelection();setStatus('WAV-Download angefordert · ungefilterte eigene Stimme.');
+ }catch(e){setStatus('Export: '+e.message,'error')}
+}
+function setSelectionEdge(which,value){if(!selection)return;const min=Math.min(.05,voiceSeconds());if(which==='a')selection.a=clamp(value,0,selection.b-min);else selection.b=clamp(value,selection.a+min,voiceSeconds());updateSelectionUI();drawTracks()}
+function bindSessionControls(){
+ $('start').onclick=togglePlayback;$('record').onclick=toggleRecording;$('export').onclick=beginSelection;$('exportCancel').onclick=cancelSelection;$('exportSave').onclick=downloadSelection;
+ $('clear').onclick=()=>{if(busy)return;if((voiceSeconds()>0||history.length)&&!confirm('Eigene Aufnahme und Spektrogramm löschen? Begleitung und Referenz bleiben geladen.'))return;pauseTransport();clearVoice();$('importStatus').hidden=true;setStatus('Eigene Aufnahme gelöscht.');};
+ $('backLive').onclick=jumpLive;
+ for(const [id,fn] of [['file',importVoice],['backingFile',loadBacking],['referenceFile',loadReference],['songFile',loadSong]])$(id).addEventListener('change',e=>{const f=e.target.files[0];e.target.value='';fn(f)});
+ $('songExport').onclick=downloadBacking;
+ $('removeBacking').onclick=()=>{if(busy)return;pauseTransport();backing=null;$('songProgress').hidden=true;updateKaraoke();rebuildBitmap();drawAll();setButtons();};
+ $('removeReference').onclick=()=>{if(busy)return;referenceToken++;pauseTransport();reference=null;$('songProgress').hidden=true;updateKaraoke();rebuildBitmap();drawAll();setButtons();};
+ $('backingOn').onchange=updateOutput;
+ $('referenceOn').onchange=()=>{updateKaraoke();drawSpec()};
+ $('referenceOffset').onchange=()=>{let v=clamp(Math.round(Number($('referenceOffset').value)||0),-10000,10000);$('referenceOffset').value=v;updateKaraoke();drawSpec()};
+ // A deliberate horizontal gesture scrolls/seeks. Vertical page scrolling stays natural.
+ spec.addEventListener('pointerdown',e=>{if(e.button!==0||busy||historyDrag||!geom)return;historyDrag={id:e.pointerId,x:e.clientX,y:e.clientY,origin:cursor,active:false}});
+ spec.addEventListener('pointermove',e=>{const d=historyDrag;if(!d||d.id!==e.pointerId)return;const dx=e.clientX-d.x,dy=e.clientY-d.y;
+  if(!d.active){if(Math.abs(dy)>12&&Math.abs(dy)>Math.abs(dx)){historyDrag=null;return}if(Math.abs(dx)<9||Math.abs(dx)<Math.abs(dy))return;d.active=true;beginScrub();d.origin=cursor;try{spec.setPointerCapture(e.pointerId)}catch{}}
+  seekFast(d.origin-dx*cfg.seconds/Math.max(1,geom.pw));});
+ for(const ev of ['pointerup','pointercancel','lostpointercapture'])spec.addEventListener(ev,e=>{if(historyDrag?.id===e.pointerId){const active=historyDrag.active;historyDrag=null;if(active)finishScrub()}});
+ spec.addEventListener('wheel',e=>{if(!busy&&(Math.abs(e.deltaX)>Math.abs(e.deltaY)||e.shiftKey)){e.preventDefault();seekTo(cursor+(e.deltaX||e.deltaY)*cfg.seconds/Math.max(1,geom.pw))}},{passive:false});
+ spec.tabIndex=0;spec.addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key)||busy)return;e.preventDefault();seekTo(e.key==='Home'?0:e.key==='End'?timelineEnd():cursor+(e.key==='ArrowLeft'?-1:1))});
+ // The white handles are the only draggable selection controls.
+ for(const [id,edge] of [['selStart','a'],['selEnd','b']]){
+  const el=$(id);el.addEventListener('pointerdown',e=>{if(!selection||e.button!==0)return;e.preventDefault();e.stopPropagation();exportDragging={id:e.pointerId,edge,x:e.clientX,start:selection[edge]};el.setPointerCapture(e.pointerId)});
+  el.addEventListener('pointermove',e=>{if(exportDragging?.id!==e.pointerId)return;setSelectionEdge(edge,exportDragging.start+(e.clientX-exportDragging.x)*cfg.seconds/geom.pw)});
+  for(const event of ['pointerup','pointercancel','lostpointercapture'])el.addEventListener(event,e=>{if(exportDragging?.id===e.pointerId)exportDragging=null});
+  el.addEventListener('keydown',e=>{if(!selection||!['ArrowLeft','ArrowRight'].includes(e.key))return;e.preventDefault();setSelectionEdge(edge,selection[edge]+(e.key==='ArrowLeft'?-.1:.1))});
+ }
+ const trackTime=e=>{const r=trackCanvas.getBoundingClientRect();return clamp((e.clientX-r.left-3)/Math.max(1,r.width-6),0,1)*timelineEnd()};
+ trackCanvas.addEventListener('pointerdown',e=>{if(e.button!==0||busy)return;e.preventDefault();beginScrub();trackDrag=e.pointerId;trackCanvas.setPointerCapture(e.pointerId);seekFast(trackTime(e))});
+ trackCanvas.addEventListener('pointermove',e=>{if(trackDrag===e.pointerId)seekFast(trackTime(e))});
+ for(const ev of ['pointerup','pointercancel','lostpointercapture'])trackCanvas.addEventListener(ev,e=>{if(trackDrag===e.pointerId){trackDrag=null;finishScrub()}});
+ $('trackSeek').hidden=true;trackCanvas.tabIndex=0;trackCanvas.addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key)||busy)return;e.preventDefault();seekTo(e.key==='Home'?0:e.key==='End'?timelineEnd():cursor+(e.key==='ArrowLeft'?-1:1));});
+}
 
 const practicePresets={
  overtone:{label:'Obertongesang',min:0,max:2300,seconds:8,fft:16384,scale:'linear',range:'55,1200',show:false,harm:true},
@@ -240,26 +768,20 @@ function vibratoSegments(frames,rate,minHz=0,maxHz=Infinity){
 }
 function analyseVisibleVibrato(){if(!frozen)return;setView('spec');const slots=Math.round(cfg.seconds*RATE),frames=visibleFrames(slots);annotations=vibratoSegments(frames,RATE,cfg.min,cfg.max).map(v=>({...v,start:v.start+slots-frames.length,end:v.end+slots-frames.length}));const result=$('vibResults');result.replaceChildren();result.hidden=!annotations.length;
  $('vibStatus').textContent=annotations.length?annotations.length+' Vibratoabschnitt(e) · Schätzwerte':'Kein ausreichend regelmäßiges Vibrato im sichtbaren Bereich erkannt.';
- for(const a of annotations){const p=document.createElement('div'),strong=document.createElement('strong');strong.textContent='Rate '+fmt(a.rate)+' Hz · Amplitude ±'+Math.round(a.extent)+' Cent';p.append(strong,document.createTextNode(' · '+fmt((a.start-slots)/RATE)+' bis '+fmt((a.end-slots)/RATE)+' s'));result.append(p);}drawAll();}
+ for(const a of annotations){const p=document.createElement('div'),strong=document.createElement('strong');strong.textContent='Rate '+fmt(a.rate)+' Hz · Amplitude ±'+Math.round(a.extent)+' Cent';p.append(strong,document.createTextNode(' · '+timeText(Math.max(0,viewStart()+a.start/RATE),true)+' bis '+timeText(Math.max(0,viewStart()+a.end/RATE),true)));result.append(p);}drawAll();}
 function drawVibrato(c,x,y,pw,ph){if(!frozen||!annotations.length)return;const slots=Math.round(cfg.seconds*RATE);c.save();c.beginPath();c.rect(x,y,pw,ph);c.clip();c.font='bold 11px system-ui';c.textAlign='center';c.textBaseline='middle';let laneEnds=[-Infinity,-Infinity,-Infinity];for(const a of annotations){const l=x+pw*a.start/slots,r=x+pw*a.end/slots,mid=(l+r)/2,label=fmt(a.rate)+' Hz · ±'+Math.round(a.extent)+' ct',width=c.measureText(label).width+10,center=clamp(mid,x+width/2,x+pw-width/2);let lane=laneEnds.findIndex(v=>v<center-width/2-3);if(lane<0)lane=laneEnds.indexOf(Math.min(...laneEnds));laneEnds[lane]=center+width/2;const yy=y+12+lane*24;c.fillStyle='#61f0c711';c.fillRect(l,y,r-l,ph);c.strokeStyle='#61f0c7';c.lineWidth=1.5;c.beginPath();c.moveTo(l,yy+7);c.lineTo(l,yy+12);c.lineTo(r,yy+12);c.lineTo(r,yy+7);c.stroke();c.fillStyle='#11252d';c.fillRect(center-width/2,yy-8,width,16);c.fillStyle='#a1ffe5';c.fillText(label,center,yy);}c.restore();}
 for(const b of document.querySelectorAll('[data-practice]'))b.onclick=()=>applyPractice(b.dataset.practice);
 $('analyseVibrato').onclick=analyseVisibleVibrato;$('fitPitch').onclick=fitVisiblePitch;
-
-$('backLive').onclick=jumpLive;
 $('autoCalYes').onclick=()=>{const result=visibleCalibration(autoCalFrames,cfg.min,cfg.max);dismissAutoCal();applyCalibration(result);};
 $('autoCalNo').onclick=dismissAutoCal;
-spec.addEventListener('pointerdown',e=>{if(e.button!==0||historyDrag||!geom)return;historyDrag={id:e.pointerId,x:e.clientX,y:e.clientY,last:e.clientX,remainder:0,active:false};});
-spec.addEventListener('pointermove',e=>{const d=historyDrag;if(!d||d.id!==e.pointerId)return;if(!d.active){const dx=e.clientX-d.x,dy=e.clientY-d.y;if(Math.abs(dy)>12&&Math.abs(dy)>Math.abs(dx)){historyDrag=null;return;}if(Math.abs(dx)<9||Math.abs(dx)<Math.abs(dy))return;d.active=true;try{spec.setPointerCapture(e.pointerId)}catch{};}const delta=(e.clientX-d.last)*windowSlots()/Math.max(1,geom.pw)+d.remainder;const step=Math.trunc(delta);d.remainder=delta-step;d.last=e.clientX;if(step)setHistoryOffset(historyOffset+step);});
-for(const ev of ['pointerup','pointercancel','lostpointercapture'])spec.addEventListener(ev,e=>{if(historyDrag?.id===e.pointerId)historyDrag=null;});
-spec.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)>Math.abs(e.deltaY)||e.shiftKey){e.preventDefault();const delta=e.deltaX||e.deltaY;setHistoryOffset(historyOffset-delta*windowSlots()/Math.max(1,geom.pw));}},{passive:false});
-spec.tabIndex=0;spec.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'||e.key==='Home'||e.key==='End'){e.preventDefault();setHistoryOffset(e.key==='Home'?maxHistoryOffset():e.key==='End'?0:historyOffset+(e.key==='ArrowLeft'?RATE:-RATE));}});
-$('detailReset').onclick=()=>{$('detail').value=0;readConfig('detail');rebuildBitmap();drawAll()};$('calibrate').onclick=calibrateVisible;$('start').onclick=toggleRun;$('clear').onclick=resetHistory;$('record').onclick=recordToggle;
-$('monitor').addEventListener('change',()=>{if($('monitor').checked&&!confirm('Kopfhörer angeschlossen? Live-Mithören kann über Lautsprecher eine laute Rückkopplung erzeugen.'))$('monitor').checked=false;updateOutput()});
-for(const id of ['fmin','fmax','scale','palette','pitchRange','showPitch','showHarm','flow','fhigh','filter'])$(id).addEventListener('change',()=>{if(['fmin','fmax','scale','pitchRange','showHarm'].includes(id))markCustom();readConfig(id);if(id==='pitchRange')updatePitchWindow();if(['fmin','fmax','scale'].includes(id))clearVibrato();rebuildBitmap();drawAll()});
-for(const id of ['seconds','floor','ceiling','detail'])$(id).addEventListener('input',()=>{if(id==='seconds'){markCustom();clearVibrato()}else if(id==='detail')markCustom();readConfig(id);rebuildBitmap();drawAll()});$('volume').addEventListener('input',()=>readConfig());$('fft').addEventListener('change',()=>{markCustom();setFFT();readConfig();updatePitchWindow();rebuildBitmap();drawAll()});
+$('detailReset').onclick=()=>{$('detail').value=0;readConfig('detail');rebuildBitmap();drawAll()};$('calibrate').onclick=calibrateVisible;
+bindSessionControls();
+
+for(const id of ['fmin','fmax','scale','palette','pitchRange','showPitch','flow','fhigh','filter'])$(id).addEventListener('change',()=>{if(['fmin','fmax','scale','pitchRange'].includes(id))markCustom();readConfig(id);if(id==='pitchRange')updatePitchWindow();if(['fmin','fmax','scale'].includes(id))clearVibrato();rebuildBitmap();drawAll()});
+for(const id of ['seconds','floor','ceiling','detail'])$(id).addEventListener('input',()=>{if(id==='seconds'){markCustom();clearVibrato()}else if(id==='detail')markCustom();readConfig(id);rebuildBitmap();drawAll()});$('fft').addEventListener('change',()=>{markCustom();setFFT();readConfig();updatePitchWindow();rebuildBitmap();drawAll()});
 for(const b of document.querySelectorAll('[data-range]'))b.onclick=()=>{markCustom();clearVibrato();const [a,z]=b.dataset.range.split(',');$('fmin').value=a;$('fmax').value=z;readConfig();rebuildBitmap();drawAll()};
 function pointerFreq(e){const r=spectrum.getBoundingClientRect();return hzAt(clamp((e.clientX-r.left-sgeom.x)/sgeom.pw,0,1));}spectrum.addEventListener('pointerdown',e=>{if(e.button!==0||!sgeom)return;drag={a:pointerFreq(e),b:pointerFreq(e),x:e.clientX};spectrum.setPointerCapture(e.pointerId);drawSpectrum()});spectrum.addEventListener('pointermove',e=>{if(drag){drag.b=pointerFreq(e);drawSpectrum()}});spectrum.addEventListener('pointerup',e=>{if(!drag)return;drag.b=pointerFreq(e);if(Math.abs(e.clientX-drag.x)>5){$('flow').value=Math.round(Math.min(drag.a,drag.b));$('fhigh').value=Math.round(Math.max(drag.a,drag.b));readConfig();$('spectrumHint').textContent='Filterband gewählt. Zum Anhören „Bandpass für Wiedergabe“ aktivieren.'}drag=null;drawSpectrum()});spectrum.addEventListener('pointercancel',()=>{drag=null;drawSpectrum()});
-window.addEventListener('pagehide',e=>{if(e.persisted){stopSource('Sitzung unterbrochen.',true);}else{stopSource('Sitzung beendet.',true);if(ac)ac.close();if(mediaURL)URL.revokeObjectURL(mediaURL)}});
+window.addEventListener('pagehide',e=>{generation++;pauseTransport();if(stream){stream.getTracks().forEach(t=>t.stop());stream=null;mic=null;}if(!e.persisted&&ac)ac.close();});
 
 // Display dB mapping is fixed, independent of the selected intensity range.
 function dbPercent(db){return (0-db)/145*100;}
@@ -294,7 +816,7 @@ function drawPianoAxis(c,x,y,pw,ph){
  c.restore();c.font='10px system-ui';c.textBaseline='middle';c.textAlign='left';
  for(let n=Math.ceil(lo);n<=Math.floor(hi);n++){const yy=Y(n),pc=((n%12)+12)%12;const octave=pc===0; c.strokeStyle=octave?'#ffffff55':pc===9?'#ffffff30':'#ffffff18';c.lineWidth=octave?1.1:.65;c.beginPath();c.moveTo(x,yy);c.lineTo(x+pw,yy);c.stroke();const label=step>=13||(!black(n)&&step>=8)|| (step>=4&&[0,4,7].includes(pc)) ||octave;if(label&&yy>=y+4&&yy<=y+ph-4){c.fillStyle=octave?'#e4e5e8':'#a9abb0';c.fillText(noteNames19[pc]+(Math.floor(n/12)-1),x+pw+4,yy);}}
 }
-function setView(which){const live=which==='spec';$('specView').hidden=!live;$('spectrumView').hidden=live;$('viewSpec').setAttribute('aria-pressed',String(live));$('viewSpectrum').setAttribute('aria-pressed',String(!live));$('viewLabel').textContent=live?'Live-Spektrogramm (Zeitverlauf)':historyOffset?'Spektrum am Ende des Zeitfensters':'Momentanes Spektrum';resize();}
+function setView(which){const live=which==='spec';$('specView').hidden=!live;$('spectrumView').hidden=live;$('viewSpec').setAttribute('aria-pressed',String(live));$('viewSpectrum').setAttribute('aria-pressed',String(!live));$('viewLabel').textContent=live?'Live-Spektrogramm (Zeitverlauf)':'Spektrum an der aktuellen Position';resize();}
 $('viewSpec').onclick=()=>setView('spec');$('viewSpectrum').onclick=()=>setView('spectrum');
 for(const [id,value] of [['axisLinear','linear'],['axisLog','log']])$(id).onclick=()=>{$('scale').value=value;$('scale').dispatchEvent(new Event('change'));};
 const freqPos=f=>Math.log1p(f/100)/Math.log1p(100), freqAt=t=>100*Math.expm1(t*Math.log1p(100));
@@ -319,5 +841,5 @@ function bindQuickRail(id,whichIds,position,fromPosition){const rail=$(id);let h
 bindQuickRail('freqRail',{freqLower:'fmin',freqUpper:'fmax'},which=>freqPos(+$(which).value),freqAt);
 bindQuickRail('timeRail',{timeHandle:'seconds'},()=> (+$('seconds').value-1)/14,p=>1+14*p);
 
-readConfig();setButtons();new ResizeObserver(resize).observe(spec);new ResizeObserver(resize).observe(spectrum);resize();frameLoop();
+readConfig();setButtons();new ResizeObserver(resize).observe(spec);new ResizeObserver(resize).observe(spectrum);new ResizeObserver(drawTracks).observe($('tracks'));resize();frameLoop();
 </script></body></html>
